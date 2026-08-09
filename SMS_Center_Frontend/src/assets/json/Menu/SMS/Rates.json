@@ -1,0 +1,62 @@
+[
+    {
+        "parentId": "115e5d5f-a8ca-4677-8cd0-bdcd7b16ea91",
+        "name": "0010",
+        "type": null,
+        "viewName": "Menu.Rates",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-coins",
+        "urlfield": "ratecompilation",
+        "color": "#53df99",
+        "id": "fe3757d2-4794-4ed0-b7d6-023a5dbe55df",
+        "friendlyName": "SMSRatesChild1"
+    },
+    {
+        "parentId": "115e5d5f-a8ca-4677-8cd0-bdcd7b16ea91",
+        "name": "0020",
+        "type": null,
+        "viewName": "Menu.AutoRateCompilation",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-ranking-star",
+        "urlfield": "autoratecompilation",
+        "color": "#53df99",
+        "id": "edde93d4-1f46-42cb-bf9f-178c44bf1f1c",
+        "friendlyName": "SMSRatesChild2"
+    },
+    {
+        "parentId": "115e5d5f-a8ca-4677-8cd0-bdcd7b16ea91",
+        "name": "0030",
+        "type": null,
+        "viewName": "Menu.RateSheetParsing",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bx-spreadsheet",
+        "urlfield": "RateSheetParsing",
+        "color": "#53df99",
+        "id": "8c6cf405-61b6-4710-b42e-31a9d617f16c",
+        "friendlyName": "SMSRatesChild3"
+    },
+    {
+        "parentId": "115e5d5f-a8ca-4677-8cd0-bdcd7b16ea91",
+        "name": "0040",
+        "type": null,
+        "viewName": "Menu.AutoImportRules",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fas fa-file-import",
+        "urlfield": "autoimprule",
+        "color": "#53df99",
+        "id": "8cd096e2-6dc8-4565-93d0-b111c620e865",
+        "friendlyName": "SMSRatesChild4"
+    }
+]

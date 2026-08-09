@@ -1,0 +1,202 @@
+<!-- Activity Timeline -->
+<div id="user-confirm" class="card pb-4">
+  <div
+    class="card-header d-flex align-items-center justify-content-between mb-3"
+  >
+    <h5 class="card-title m-0 me-2">
+      {{ "UserProfileConfirmLine" | translate }}
+    </h5>
+    <div class="dropdown primary-font"></div>
+  </div>
+  <div class="card-body">
+    <!-- Activity Timeline -->
+    <ul class="timeline">
+      <li class="timeline-item timeline-item-transparent ps-4">
+        <app-loading-panel *ngIf="apiResponse.carrier.loading"></app-loading-panel>
+        <span class="timeline-point timeline-point-success"
+        [ngClass]="{
+          'timeline-point-success': apiResponse.carrier.isCompeleted==true
+          ,'timeline-point-danger':apiResponse.carrier.isCompeleted==false
+      }"
+        ></span>
+        <div class="timeline-event pb-2">
+          <div class="timeline-header mb-1">
+            <h6 class="mb-0 mt-n1">{{"RegisterCarrier" | translate }}</h6>
+            <i *ngIf="apiResponse.carrier.isCompeleted==true" class='bx bxs-badge-check verified-icon'></i>
+          </div>
+          <p class="mb-2">{{"Register.des" | translate }}</p>
+          <div class="d-flex flex-wrap" *ngIf="apiResponse.carrier.isCompeleted==false">
+              <button type="button" class="btn btn-danger" [routerLink]="'/carrier'" routerLinkActive="active">{{"RegisterCarrier" | translate }}</button>
+          </div>
+        </div>
+      </li>
+      <li class="timeline-item timeline-item-transparent ps-4">
+        <app-loading-panel *ngIf="apiResponse.account.loading"></app-loading-panel>
+        <span class="timeline-point"
+        [ngClass]="{
+          'timeline-point-success': apiResponse.account.isCompeleted==true
+          ,'timeline-point-danger':apiResponse.account.isCompeleted==false
+      }"
+        ></span>
+        <div class="timeline-event pb-2">
+          <div class="timeline-header mb-1">
+            <h6 class="mb-0 mt-n1">{{"RegisterAccount" | translate }}</h6>
+              <i *ngIf="apiResponse.account.isCompeleted==true" class='bx bxs-badge-check verified-icon'></i>
+          </div>
+          <p class="mb-2">
+            {{"Account.des" | translate }}
+          </p>
+          <div class="d-flex flex-wrap" *ngIf="apiResponse.account.isCompeleted==false">
+              <button type="button" class="btn btn-danger" [routerLink]="'/account'" routerLinkActive="active">{{"RegisterAccount" | translate }}</button>
+          </div>
+        </div>
+      </li>
+      <li class="timeline-item timeline-item-transparent ps-4">
+        <app-loading-panel *ngIf="apiResponse.currency.loading"></app-loading-panel>
+        <span class="timeline-point"
+        [ngClass]="{
+          'timeline-point-success': apiResponse.currency.isCompeleted==true
+          ,'timeline-point-danger':apiResponse.currency.isCompeleted==false
+      }"
+        ></span>
+        <div class="timeline-event pb-0">
+          <div class="timeline-header mb-1">
+            <h6 class="mb-0 mt-n1">{{ "Currency"| translate }}</h6>
+            <i *ngIf="apiResponse.currency.isCompeleted==true" class='bx bxs-badge-check verified-icon'></i>
+          </div>
+          <p class="mb-2">{{ "Currency.des"| translate }}
+          </p>
+          <div class="d-flex flex-wrap" *ngIf="apiResponse.currency.isCompeleted==false">
+              <button type="button" class="btn btn-danger" [routerLink]="'/currency'" routerLinkActive="active">{{ "Currency.add"| translate }}</button>
+          </div>
+        </div>
+      </li>
+      <li class="timeline-item timeline-item-transparent ps-4">
+        <app-loading-panel *ngIf="apiResponse.shortCode.loading"></app-loading-panel>
+        <span class="timeline-point"
+        [ngClass]="{
+          'timeline-point-success': apiResponse.shortCode.isCompeleted==true
+          ,'timeline-point-danger':apiResponse.shortCode.isCompeleted==false
+      }"
+        ></span>
+        <div class="timeline-event pb-0">
+          <div class="timeline-header mb-1">
+            <h6 class="mb-0 mt-n1">{{ "default.default.default.ShortCode"| translate }}</h6>
+            <i *ngIf="apiResponse.shortCode.isCompeleted==true" class='bx bxs-badge-check verified-icon'></i>
+          </div>
+          <p class="mb-2">{{ "ShortCode.des"| translate }}
+          </p>
+          <div class="d-flex flex-wrap" *ngIf="apiResponse.shortCode.isCompeleted==false">
+              <button type="button" class="btn btn-danger" [routerLink]="'/shortcode'" routerLinkActive="active">{{ "ShortCode.add"| translate }}</button>
+          </div>
+        </div>
+      </li>
+      <li class="timeline-item timeline-item-transparent ps-4">
+        <app-loading-panel *ngIf="apiResponse.product.loading"></app-loading-panel>
+        <span class="timeline-point"
+        [ngClass]="{
+          'timeline-point-success': apiResponse.product.isCompeleted==true
+          ,'timeline-point-danger':apiResponse.product.isCompeleted==false
+      }"
+        ></span>
+        <div class="timeline-event pb-0">
+          <div class="timeline-header mb-1">
+            <h6 class="mb-0 mt-n1">{{ "product"| translate }}</h6>
+            <i *ngIf="apiResponse.product.isCompeleted==true" class='bx bxs-badge-check verified-icon'></i>
+          </div>
+          <p class="mb-2">
+            {{ "product.des"| translate }}
+          </p>
+          <div class="d-flex flex-wrap" *ngIf="apiResponse.product.isCompeleted==false">
+              <button type="button" class="btn btn-danger" [routerLink]="'/product'" routerLinkActive="active">{{ "product.add"| translate }}</button>
+          </div>
+        </div>
+      </li>
+      <li class="timeline-item timeline-item-transparent ps-4">
+        <app-loading-panel *ngIf="apiResponse.tag.loading"></app-loading-panel>
+        <span class="timeline-point"
+        [ngClass]="{
+          'timeline-point-primary': apiResponse.tag.isCompeleted==true
+          ,'timeline-point-warning':apiResponse.tag.isCompeleted==false
+      }"
+      ></span>
+        <div class="timeline-event pb-0">
+          <div class="timeline-header mb-1">
+            <h6 class="mb-0 mt-n1">{{ "TimeLine.tags"| translate }}</h6>
+            <i *ngIf="apiResponse.tag.isCompeleted==true" class='bx bxs-badge-check optional-icon'></i>
+          </div>
+          <p class="mb-2">{{ "TimeLine.tags.des"| translate }}
+          </p>
+          <div class="d-flex flex-wrap" *ngIf="apiResponse.tag.isCompeleted==false">
+              <button type="button" class="btn btn-warning" [routerLink]="'/tag'" routerLinkActive="active">{{ "TimeLine.tags.add"| translate }}</button>
+          </div>
+        </div>
+      </li>
+      <li class="timeline-item timeline-item-transparent ps-4" *ngIf="userIsAdmin">
+        <app-loading-panel *ngIf="apiResponse.smsChannel.loading"></app-loading-panel>
+        <span class="timeline-point"
+        [ngClass]="{
+          'timeline-point-success': apiResponse.smsChannel.isCompeleted==true
+          ,'timeline-point-warning':apiResponse.smsChannel.isCompeleted==false
+      }"
+        ></span>
+        <div class="timeline-event pb-0">
+          <div class="timeline-header mb-1">
+            <h6 class="mb-0 mt-n1">{{ "smschannel"| translate }}</h6>
+            <i *ngIf="apiResponse.smsChannel.isCompeleted==true" class='bx bxs-badge-check verified-icon'></i>
+          </div>
+          <p class="mb-2">{{ "smschannel.des"| translate }}
+          </p>
+          <div class="d-flex flex-wrap" *ngIf="apiResponse.smsChannel.isCompeleted==false">
+              <button type="button" class="btn btn-danger" [routerLink]="'/smschannel'" routerLinkActive="active">{{ "smschannel.add"| translate }}</button>
+          </div>
+        </div>
+      </li>
+      <li class="timeline-item timeline-item-transparent ps-4" *ngIf="userIsAdmin">
+        <app-loading-panel *ngIf="apiResponse.smsPOI.loading"></app-loading-panel>
+        <span class="timeline-point"
+        [ngClass]="{
+          'timeline-point-success': apiResponse.smsPOI.isCompeleted==true
+          ,'timeline-point-warning':apiResponse.smsPOI.isCompeleted==false
+      }"
+      ></span>
+        <div class="timeline-event pb-0">
+          <div class="timeline-header mb-1">
+            <h6 class="mb-0 mt-n1">{{ "SMS POI"| translate }}</h6>
+            <i *ngIf="apiResponse.smsPOI.isCompeleted==true" class='bx bxs-badge-check verified-icon'></i>
+          </div>
+          <p class="mb-2">{{ "POI.add"| translate }}
+          </p>
+          <div class="d-flex flex-wrap" *ngIf="apiResponse.smsPOI.isCompeleted==false">
+              <button type="button" class="btn btn-danger" [routerLink]="'/smspoi'" routerLinkActive="active">{{ "POI.reg"| translate }}</button>
+          </div>
+        </div>
+      </li>
+      <li class="timeline-item timeline-item-transparent ps-4" *ngIf="userIsAdmin">
+        <app-loading-panel *ngIf="apiResponse.ContractCompany.loading"></app-loading-panel>
+        <span class="timeline-point"
+        [ngClass]="{
+          'timeline-point-primary': apiResponse.ContractCompany.isCompeleted==true
+          ,'timeline-point-warning':apiResponse.ContractCompany.isCompeleted==false
+      }"
+        ></span>
+        <div class="timeline-event pb-0">
+          <div class="timeline-header mb-1">
+            <h6 class="mb-0 mt-n1">{{ "ContractCompany"| translate }}</h6>
+            <i *ngIf="apiResponse.ContractCompany.isCompeleted==true" class='bx bxs-badge-check optional-icon'></i>
+          </div>
+          <p class="mb-2">{{ "ContractCompany.add"| translate }}
+          </p>
+          <div class="d-flex flex-wrap" *ngIf="apiResponse.ContractCompany.isCompeleted==false">
+              <button type="button" class="btn btn-warning" [routerLink]="'/contract-company'" routerLinkActive="active">{{ "ContractCompany.des"| translate }}</button>
+          </div>
+        </div>
+      </li>
+      <li class="timeline-end-indicator">
+        <i class="bx bx-check-circle"></i>
+      </li>
+    </ul>
+    <!-- /Activity Timeline -->
+  </div>
+</div>
+<!--/ Activity Timeline -->

@@ -1,0 +1,3 @@
+run 				==>			ng server
+Package install		==>			npm install
+install angular		==>			npm i @angilar/cli@15

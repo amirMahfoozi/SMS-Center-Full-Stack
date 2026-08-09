@@ -1,0 +1,157 @@
+<div class="notifications-page">
+  <div class="notifications-hero">
+    <div>
+      <h3>Notification Center</h3>
+      <p>Operational messages from routing, finance, rate import, delivery monitoring and system health.</p>
+    </div>
+    <div class="hero-actions">
+      <button class="btn btn-outline-primary" (click)="markAllRead()">
+        <i class="bx bx-check-double me-1"></i>
+        Mark all read
+      </button>
+      <button class="btn btn-primary" (click)="fetchData()">
+        <i class="bx bx-refresh me-1"></i>
+        Refresh
+      </button>
+    </div>
+  </div>
+
+  <div class="notification-kpis">
+    <div class="notification-kpi-card">
+      <span class="kpi-icon primary"><i class="bx bx-bell"></i></span>
+      <small>Total notifications</small>
+      <strong>{{ allNotifications.length }}</strong>
+      <p>Visible monitoring events</p>
+    </div>
+    <div class="notification-kpi-card">
+      <span class="kpi-icon warning"><i class="bx bx-envelope"></i></span>
+      <small>Unread</small>
+      <strong>{{ unreadNotifications.length }}</strong>
+      <p>Events not reviewed yet</p>
+    </div>
+    <div class="notification-kpi-card">
+      <span class="kpi-icon danger"><i class="bx bx-error-circle"></i></span>
+      <small>Critical</small>
+      <strong>{{ criticalCount }}</strong>
+      <p>Margin or service risk</p>
+    </div>
+    <div class="notification-kpi-card">
+      <span class="kpi-icon info"><i class="bx bx-info-circle"></i></span>
+      <small>Warnings</small>
+      <strong>{{ warningCount }}</strong>
+      <p>Needs operator attention</p>
+    </div>
+  </div>
+
+  <app-loading-panel *ngIf="loading"></app-loading-panel>
+
+  <div class="row g-4" *ngIf="!loading">
+    <div class="col-xl-5 col-lg-6 col-12">
+      <div class="notification-card h-100">
+        <div class="notification-card-header">
+          <div>
+            <h5>Message inbox</h5>
+            <span>{{ filteredNotifications.length }} messages</span>
+          </div>
+          <div class="notification-filter-group">
+            <button class="btn btn-sm" [ngClass]="activeFilter === 'all' ? 'btn-primary' : 'btn-outline-primary'" (click)="setFilter('all')">All</button>
+            <button class="btn btn-sm" [ngClass]="activeFilter === 'unread' ? 'btn-primary' : 'btn-outline-primary'" (click)="setFilter('unread')">Unread</button>
+            <button class="btn btn-sm" [ngClass]="activeFilter === 'critical' ? 'btn-primary' : 'btn-outline-primary'" (click)="setFilter('critical')">Critical</button>
+            <button class="btn btn-sm" [ngClass]="activeFilter === 'warning' ? 'btn-primary' : 'btn-outline-primary'" (click)="setFilter('warning')">Warnings</button>
+          </div>
+        </div>
+
+        <div class="notification-list" *ngIf="filteredNotifications.length > 0">
+          <div class="notification-item" *ngFor="let item of filteredNotifications; let i=index" [ngClass]="selectedNotification === item ? 'selected' : ''" (click)="openNotification(item, i)">
+            <div class="notification-icon" [ngClass]="severityClass(item)"><i [class]="severityIcon(item)"></i></div>
+            <div class="notification-body">
+              <div class="d-flex align-items-center justify-content-between gap-2">
+                <h6>{{ item.title || item.friendlyName || 'Notification' }}</h6>
+                <span class="severity-pill" [ngClass]="severityClass(item)">{{ item.severity || item.type || 'info' }}</span>
+              </div>
+              <p>{{ item.message || item.shortDescription || item.description || '-' }}</p>
+              <div class="notification-meta">
+                <span><i class="bx bx-layer me-1"></i>{{ item.source || item.type || 'SMS Center' }}</span>
+                <span><i class="bx bx-calendar me-1"></i>{{ displayDate(item.createdAt || item.dateAdded) }}</span>
+                <span *ngIf="!item.seen" class="unread-dot"><i class="bx bxs-circle me-1"></i>Unread</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="notification-empty" *ngIf="filteredNotifications.length === 0">
+          <i class="bx bx-check-shield"></i>
+          <h5>No notifications here</h5>
+          <p>The selected notification filter is clear.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-xl-7 col-lg-6 col-12">
+      <div class="notification-card h-100">
+        <div class="notification-card-header details-header">
+          <div>
+            <h5>{{ selectedNotification?.title || selectedNotification?.friendlyName || 'Notification details' }}</h5>
+            <span>{{ selectedNotification?.source || 'Select a notification to inspect it' }}</span>
+          </div>
+          <span class="severity-pill" *ngIf="selectedNotification" [ngClass]="severityClass(selectedNotification)">{{ selectedNotification.severity || selectedNotification.type }}</span>
+        </div>
+
+        <div *ngIf="selectedNotification" class="notification-detail-body">
+          <div class="detail-summary">
+            <div class="detail-icon" [ngClass]="severityClass(selectedNotification)"><i [class]="severityIcon(selectedNotification)"></i></div>
+            <div>
+              <h4>{{ selectedNotification.title || selectedNotification.friendlyName }}</h4>
+              <p>{{ selectedNotification.message || selectedNotification.shortDescription || selectedNotification.description }}</p>
+            </div>
+          </div>
+
+          <div class="detail-grid">
+            <div class="detail-cell">
+              <small>Status</small>
+              <strong>{{ selectedNotification.seen ? 'Read' : 'Unread' }}</strong>
+            </div>
+            <div class="detail-cell">
+              <small>Severity</small>
+              <strong>{{ selectedNotification.severity || selectedNotification.type }}</strong>
+            </div>
+            <div class="detail-cell">
+              <small>Source</small>
+              <strong>{{ selectedNotification.source || 'SMS Center' }}</strong>
+            </div>
+            <div class="detail-cell">
+              <small>Created at</small>
+              <strong>{{ displayDate(selectedNotification.createdAt || selectedNotification.dateAdded) }}</strong>
+            </div>
+          </div>
+
+          <div class="detail-note">
+            <i class="bx bx-info-circle"></i>
+            <p>These notifications surface delivery, routing, finance, and system-health issues for administrators.</p>
+          </div>
+
+          <div class="detail-actions">
+            <button class="btn btn-primary" (click)="markRead(selectedNotification)" [disabled]="selectedNotification.seen">
+              <i class="bx bx-envelope-open me-1"></i>
+              Mark as read
+            </button>
+            <button class="btn btn-outline-secondary" [routerLink]="selectedNotification.link || '/admindashboard'">
+              <i class="bx bx-link-external me-1"></i>
+              Open related page
+            </button>
+            <button class="btn btn-outline-danger" (click)="archive(selectedNotification)">
+              <i class="bx bx-archive me-1"></i>
+              Archive
+            </button>
+          </div>
+        </div>
+
+        <div *ngIf="!selectedNotification" class="notification-empty details-empty">
+          <i class="bx bx-bell-off"></i>
+          <h5>No notification selected</h5>
+          <p>Select a notification from the inbox to view details.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,142 @@
+<div class="home-page container-xxl flex-grow-1 container-p-y">
+  <section class="home-hero sms-surface">
+    <div class="hero-copy">
+      <span class="hero-eyebrow"><i class="bx bx-broadcast"></i>{{ 'HomeHeroEyebrow' | translate }}</span>
+      <h1>{{ 'HomeHeroTitle' | translate }}</h1>
+      <p>{{ 'HomeHeroSubtitle' | translate }}</p>
+      <div class="hero-actions">
+        <button type="button" class="btn btn-primary" [routerLink]="'/admindashboard'">
+          <i class="bx bx-line-chart"></i>
+          {{ 'OpenOperationsDashboard' | translate }}
+        </button>
+        <button type="button" class="btn btn-label-primary" [routerLink]="'/reportchart'">
+          <i class="bx bx-bar-chart-alt-2"></i>
+          {{ 'ViewReports' | translate }}
+        </button>
+      </div>
+    </div>
+    <div class="hero-status-grid">
+      <div class="hero-status-card">
+        <span class="status-dot online"></span>
+        <small>{{ 'SMPPConnectors' | translate }}</small>
+        <strong>{{ 'Healthy' | translate }}</strong>
+      </div>
+      <div class="hero-status-card">
+        <span class="status-dot warning"></span>
+        <small>{{ 'RouteMonitoring' | translate }}</small>
+        <strong>{{ 'Watch' | translate }}</strong>
+      </div>
+      <div class="hero-status-card">
+        <span class="status-dot online"></span>
+        <small>{{ 'AnalyticsCube' | translate }}</small>
+        <strong>{{ 'Ready' | translate }}</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-kpi-grid">
+    <div class="home-kpi-card clickable-card" [routerLink]="'/cartable'">
+      <div class="kpi-icon warning"><i class="bx bx-briefcase"></i></div>
+      <div>
+        <span>{{ 'OperationalTasks' | translate }}</span>
+        <h2 *ngIf="!loadingCartable">{{ cartableCount }}</h2>
+        <app-loading-panel *ngIf="loadingCartable"></app-loading-panel>
+        <small>{{ 'CartableKpiDescription' | translate }}</small>
+      </div>
+    </div>
+
+    <div class="home-kpi-card clickable-card" [routerLink]="'/notifications'">
+      <div class="kpi-icon danger"><i class="bx bx-bell"></i></div>
+      <div>
+        <span>{{ 'PlatformAlerts' | translate }}</span>
+        <h2 *ngIf="!loadingNotification">{{ NotificationCount }}</h2>
+        <app-loading-panel *ngIf="loadingNotification"></app-loading-panel>
+        <small>{{ 'NotificationKpiDescription' | translate }}</small>
+      </div>
+    </div>
+
+    <div class="home-kpi-card clickable-card" [routerLink]="'/carrier'">
+      <div class="kpi-icon primary"><i class="bx bx-building-house"></i></div>
+      <div>
+        <span>{{ 'CarrierNetwork' | translate }}</span>
+        <h2>3</h2>
+        <small>{{ 'CarrierKpiDescription' | translate }}</small>
+      </div>
+    </div>
+
+    <div class="home-kpi-card clickable-card" [routerLink]="'/product'">
+      <div class="kpi-icon success"><i class="bx bx-package"></i></div>
+      <div>
+        <span>{{ 'ProductCatalog' | translate }}</span>
+        <h2>4</h2>
+        <small>{{ 'ProductKpiDescription' | translate }}</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="row g-4 align-items-stretch">
+    <div class="col-12 col-xl-7">
+      <div class="home-panel setup-panel">
+        <div class="panel-header">
+          <div>
+            <span class="panel-kicker">{{ 'OperationalReadiness' | translate }}</span>
+            <h3>{{ 'HomeApprovalTitle' | translate }}</h3>
+            <p>{{ 'HomeApprovalSubtitle' | translate }}</p>
+          </div>
+          <span class="panel-badge">{{ 'ProductionReady' | translate }}</span>
+        </div>
+        <button type="button" *ngIf="showUpdateMenuButton" class="btn btn-sm btn-outline-primary mb-3" (click)="updateMenu()">
+          {{ 'UpdateMenu' | translate }}
+        </button>
+        <app-user-time-line></app-user-time-line>
+      </div>
+    </div>
+
+    <div class="col-12 col-xl-5">
+      <div class="home-panel operations-panel">
+        <div class="panel-header compact">
+          <div>
+            <span class="panel-kicker">{{ 'OperationsMap' | translate }}</span>
+            <h3>{{ 'CoreOperationsTitle' | translate }}</h3>
+          </div>
+        </div>
+
+        <div class="operation-card" [routerLink]="'/smschannel'">
+          <i class="bx bx-transfer-alt"></i>
+          <div>
+            <h5>{{ 'SMSChannelsHelpTitle' | translate }}</h5>
+            <p>{{ 'SMSChannelsHelpShort' | translate }}</p>
+          </div>
+          <span>{{ 'Open' | translate }}</span>
+        </div>
+
+        <div class="operation-card" [routerLink]="'/routingrules'">
+          <i class="bx bx-git-branch"></i>
+          <div>
+            <h5>{{ 'RoutingHelpTitle' | translate }}</h5>
+            <p>{{ 'RoutingHelpShort' | translate }}</p>
+          </div>
+          <span>{{ 'Open' | translate }}</span>
+        </div>
+
+        <div class="operation-card" [routerLink]="'/margin'">
+          <i class="bx bx-trending-up"></i>
+          <div>
+            <h5>{{ 'MarginMonitor' | translate }}</h5>
+            <p>{{ 'MarginMonitorShort' | translate }}</p>
+          </div>
+          <span>{{ 'Open' | translate }}</span>
+        </div>
+
+        <div class="operation-card" [routerLink]="'/dataimport'">
+          <i class="bx bx-cloud-upload"></i>
+          <div>
+            <h5>{{ 'DataImportHelpTitle' | translate }}</h5>
+            <p>{{ 'DataImportHelpShort' | translate }}</p>
+          </div>
+          <span>{{ 'Open' | translate }}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

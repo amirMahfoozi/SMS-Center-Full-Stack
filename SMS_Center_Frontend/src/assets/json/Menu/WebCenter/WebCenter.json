@@ -1,0 +1,102 @@
+[
+    {
+        "parentId": "1a8dff85-0c6a-45f2-9eba-d6ff3d2f0668",
+        "name": "0010",
+        "type": null,
+        "viewName": "Menu.Contact",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-user-pin",
+        "urlfield": "contact",
+        "color": "#75a0f0",
+        "id": "caaa4cdb-cd25-467e-b78c-559530fbb577",
+        "friendlyName": "WebCenterChild1"
+    },
+    {
+        "parentId": "1a8dff85-0c6a-45f2-9eba-d6ff3d2f0668",
+        "name": "0020",
+        "type": null,
+        "viewName": "Menu.ContactGroup",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-group",
+        "urlfield": "contactgroup",
+        "color": "#75a0f0",
+        "id": "37b7f19d-e32b-4487-b08b-c2359e547799",
+        "friendlyName": "WebCenterChild2"
+    },
+    {
+        "parentId": "1a8dff85-0c6a-45f2-9eba-d6ff3d2f0668",
+        "name": "0030",
+        "type": null,
+        "viewName": "Menu.SMSCampaign",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-chat",
+        "urlfield": "smscampaign",
+        "color": "#75a0f0",
+        "id": "1e2e7fcf-9a52-45f2-85e6-9ee98c75cb43",
+        "friendlyName": "WebCenterChild3"
+    },
+    {
+        "parentId": "1a8dff85-0c6a-45f2-9eba-d6ff3d2f0668",
+        "name": "0040",
+        "type": null,
+        "viewName": "Menu.SMSPack",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-envelope-open",
+        "urlfield": "smspack",
+        "color": "#75a0f0",
+        "id": "fd7ee72d-d55b-4585-b287-0aadb2e7041f",
+        "friendlyName": "WebCenterChild4"
+    },
+    {
+        "parentId": "1a8dff85-0c6a-45f2-9eba-d6ff3d2f0668",
+        "name": "0050",
+        "type": null,
+        "viewName": "Menu.SMSPackSubscription",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-envelope",
+        "urlfield": "smspacksubscription",
+        "color": "#75a0f0",
+        "id": "2027062b-9e8e-48a8-acec-4ee2af1bc718",
+        "friendlyName": "WebCenterChild5"
+    },
+    {
+        "parentId": "1a8dff85-0c6a-45f2-9eba-d6ff3d2f0668",
+        "name": "0060",
+        "type": null,
+        "viewName": "Menu.Templates",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-file-text",
+        "urlfield": "javascript:void(0);",
+        "color": "#75a0f0",
+        "id": "ec8fc0f9-a950-4720-969f-ea525be6243e",
+        "friendlyName": "WebCenterChild6"
+    }
+]

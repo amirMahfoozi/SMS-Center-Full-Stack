@@ -1,0 +1,62 @@
+[
+    {
+        "parentId": "ad05fbd5-ac1a-42d8-930a-2ce8ea177403",
+        "name": "0010",
+        "type": null,
+        "viewName": "Menu.Agreement",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-handshake",
+        "urlfield": "/agreement",
+        "color": "#dd88a0",
+        "id": "875e834f-632c-44be-8297-c0c1f58ea4c6",
+        "friendlyName": "CarriersAgreementChild1"
+    },
+    {
+        "parentId": "ad05fbd5-ac1a-42d8-930a-2ce8ea177403",
+        "name": "0020",
+        "type": null,
+        "viewName": "Menu.Notifications",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fas fa-bell",
+        "urlfield": "/Notifications",
+        "color": "#dd88a0",
+        "id": "34ed1bd0-17ee-4670-8823-51b2b4df4e25",
+        "friendlyName": "CarriersAgreementChild2"
+    },
+    {
+        "parentId": "ad05fbd5-ac1a-42d8-930a-2ce8ea177403",
+        "name": "0030",
+        "type": null,
+        "viewName": "Menu.RateNotificationPeriod",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bx-notification",
+        "urlfield": "/RateNotificationPeriod",
+        "color": "#dd88a0",
+        "id": "accfe8b7-41b8-46ba-9a19-493a2dad119f",
+        "friendlyName": "CarriersAgreementChild3"
+    },
+    {
+        "parentId": "ad05fbd5-ac1a-42d8-930a-2ce8ea177403",
+        "name": "0040",
+        "type": null,
+        "viewName": "Menu.LegalInfo",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-legal",
+        "urlfield": "/legalinfo",
+        "color": "#dd88a0",
+        "id": "52663593-408c-4e5f-b2aa-875ed6a20759",
+        "friendlyName": "CarriersAgreementChild4"
+    }
+]

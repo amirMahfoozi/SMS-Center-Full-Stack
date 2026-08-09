@@ -1,0 +1,170 @@
+[
+    {
+        "parentId": null,
+        "name": "0010",
+        "type": null,
+        "viewName": "Menu.Home",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-home-circle",
+        "urlfield": "/home",
+        "color": "rgb(237 47 47)",
+        "id": "70136892-6d91-47cb-8b24-e884cdba1a27",
+        "friendlyName": "Root1"
+    },
+    {
+        "parentId": null,
+        "name": "0020",
+        "type": null,
+        "viewName": "Menu.Dashboard",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-gauge",
+        "urlfield": "/dashboard",
+        "color": "rgb(167,69,253)",
+        "id": "18638ae5-b826-4e9d-a346-0bf91fda6b83",
+        "friendlyName": "Root2"
+    },
+    {
+        "parentId": null,
+        "name": "0030",
+        "type": null,
+        "viewName": "Menu.AdminDashboard",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-dashboard",
+        "urlfield": "/AdminDashboard",
+        "color": "#1ABC9C",
+        "id": "43a547de-7cb6-48d5-9c6a-e5579b6b6953",
+        "friendlyName": "Root3"
+    },
+    {
+        "parentId": null,
+        "name": "0040",
+        "type": null,
+        "viewName": "Menu.Administration",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-screwdriver-wrench",
+        "urlfield": "javascript:void(0);",
+        "color": "#3973ac",
+        "id": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "friendlyName": "Root4"
+    },
+    {
+        "parentId": null,
+        "name": "0050",
+        "type": null,
+        "viewName": "Menu.Report",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/ReportChart",
+        "color": "rgb(189 185 34)",
+        "id": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "friendlyName": "Root5"
+    },
+    {
+        "parentId": null,
+        "name": "0060",
+        "type": null,
+        "viewName": "Menu.Carriers",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-building",
+        "urlfield": "javascript:void(0);",
+        "color": "#bb345a",
+        "id": "d4699f92-34e7-473a-ae91-9a3bc5e646c9",
+        "friendlyName": "Root6"
+    },
+    {
+        "parentId": null,
+        "name": "0070",
+        "type": null,
+        "viewName": "Menu.Finance",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-piggy-bank",
+        "urlfield": "javascript:void(0);",
+        "color": "#ff751a",
+        "id": "693e668d-22db-43cc-a6ab-4fa94a818fa1",
+        "friendlyName": "Root7"
+    },
+    {
+        "parentId": null,
+        "name": "0080",
+        "type": null,
+        "viewName": "Menu.ReferenceBooks",
+        "roleName":  [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-book",
+        "urlfield": "javascript:void(0);",
+        "color": "#5d2497",
+        "id": "98c5e079-967b-4b59-887b-f1b11c4f060f",
+        "friendlyName": "Root8"
+    },
+    {
+        "parentId": null,
+        "name": "0090",
+        "type": null,
+        "viewName": "Menu.SMS",
+        "roleName":  [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-message-rounded-dots",
+        "urlfield": "javascript:void(0);",
+        "color": "#20ac66",
+        "id": "3f74b4fb-8b50-4911-9afe-8258b49cfd48",
+        "friendlyName": "Root9"
+    },
+    {
+        "parentId": null,
+        "name": "0100",
+        "type": null,
+        "viewName": "Menu.WebCenter",
+        "roleName":  [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-data",
+        "urlfield": "javascript:void(0);",
+        "color": "#4781eb",
+        "id": "1a8dff85-0c6a-45f2-9eba-d6ff3d2f0668",
+        "friendlyName": "Root10"
+    }
+]

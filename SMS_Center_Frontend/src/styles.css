@@ -1,0 +1,66 @@
+.validation-alert {
+    position: relative;
+}
+.validation-alert>.alert.alert-danger  {
+    width: 100%;
+    display: block;
+    height: 100%;
+    font-size: 15px;
+    position: absolute;
+    top: 15%;
+    right: 103%;
+    box-shadow: -4px 0px 5px 0px #ffe5e5, inset 0px 0px 10px 0px #00000026;
+}
+
+.validation-alert>.alert.alert-danger :before {
+    position: absolute;
+    content: '';
+    width: 0;
+    height: 0;
+    border: 11px solid transparent;
+    border-left-color: #ead2d2;
+    right: -1.3rem;
+    top: 45%;
+}
+
+@media screen and (max-width: 1140px) {
+    .validation-alert>.alert.alert-danger  {
+        width: 100%;
+        display: block;
+        height: 100%;
+        font-size: 15px;
+        position: absolute;
+        top: -92%;
+        right: 0%;
+        box-shadow: -4px 0px 5px 0px #ffe5e5, inset 0px 0px 10px 0px #00000026;
+    }
+    
+    .validation-alert>.alert.alert-danger :before {
+        position: absolute;
+        content: '';
+        width: 0;
+        height: 0;
+        border: 11px solid transparent;
+        border-top-color: #ead2d2;
+        right: 50%;
+        top: 100%;
+    }
+}
+
+/* English locale digit/font guard
+   Some Persian UI fonts render ASCII digits with Persian-shaped glyphs.
+   In English mode, force normal Latin UI fonts for text while keeping icon fonts intact. */
+html[lang^="en"] body,
+html[lang^="en"] body :not(i):not(.bx):not([class^="bx-"]):not([class*=" bx-"]):not(.fa):not([class^="fa-"]):not([class*=" fa-"]):not(.flag-icon):not([class*=" flag-icon"]):not(.menu-icon):not(.tf-icons) {
+    font-family: "Public Sans", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+    font-variant-numeric: lining-nums tabular-nums;
+    -moz-font-feature-settings: "lnum" 1, "tnum" 1;
+    -webkit-font-feature-settings: "lnum" 1, "tnum" 1;
+    font-feature-settings: "lnum" 1, "tnum" 1;
+}
+
+html[lang^="en"] .apexcharts-text,
+html[lang^="en"] .apexcharts-tooltip,
+html[lang^="en"] .apexcharts-legend-text {
+    font-family: "Public Sans", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+}

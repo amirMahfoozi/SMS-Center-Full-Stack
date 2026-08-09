@@ -1,0 +1,225 @@
+:host {
+    --cartable-panel: #ffffff;
+    --cartable-panel-2: #f8fbff;
+    --cartable-border: #edf0f4;
+    --cartable-heading: #566a7f;
+    --cartable-text: #697a8d;
+    --cartable-muted: #a1acb8;
+    --cartable-shadow: 0 18px 55px rgba(15, 23, 42, .18);
+    --cartable-footer: #ffffff;
+}
+
+:host-context(.dark-style),
+:host-context(.dark-layout),
+:host-context([data-theme='dark']) {
+    --cartable-panel: #202a3d;
+    --cartable-panel-2: #263247;
+    --cartable-border: rgba(255, 255, 255, .075);
+    --cartable-heading: #f4f7ff;
+    --cartable-text: #c0c9dc;
+    --cartable-muted: #8d9bb8;
+    --cartable-shadow: 0 18px 55px rgba(0, 0, 0, .38);
+    --cartable-footer: #202a3d;
+}
+
+.cartable-dropdown {
+    width: 31rem;
+    border: 1px solid var(--cartable-border);
+    border-radius: 1rem;
+    box-shadow: var(--cartable-shadow);
+    overflow: hidden;
+    background: var(--cartable-panel);
+    color: var(--cartable-text);
+}
+
+.ul-style {
+    list-style-type: none;
+    max-height: 38rem;
+    background: var(--cartable-panel);
+    color: var(--cartable-text);
+}
+
+.dropdown-menu-header,
+.cartable-dropdown .border-bottom,
+.cartable-dropdown .border-top {
+    border-color: var(--cartable-border) !important;
+}
+
+.cartable-dropdown .dropdown-header,
+.cartable-dropdown .dropdown-menu-header,
+.cartable-dropdown .list-group,
+.cartable-dropdown .list-group-item,
+.cartable-dropdown .dropdown-menu-footer,
+.cartable-dropdown .dropdown-item {
+    background: var(--cartable-panel) !important;
+    color: var(--cartable-text) !important;
+}
+
+.cartable-dropdown .text-body,
+.cartable-dropdown h5,
+.cartable-dropdown strong {
+    color: var(--cartable-heading) !important;
+}
+
+.cartable-dropdown .text-muted,
+.cartable-dropdown small {
+    color: var(--cartable-muted) !important;
+}
+
+.dropdown-notifications-list.scrollable-container.scroll {
+    max-height: 30rem !important;
+}
+
+.scroll {
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+}
+
+.cartable-list-item {
+    display: flex;
+    align-items: flex-start;
+    gap: .9rem;
+    padding: 1rem 1.15rem;
+    border-color: var(--cartable-border) !important;
+}
+
+.cartable-list-item:hover,
+.cartable-dropdown .dropdown-item:hover {
+    background: var(--cartable-panel-2) !important;
+}
+
+.cartable-icon {
+    width: 2.8rem;
+    height: 2.8rem;
+    min-width: 2.8rem;
+    border-radius: .9rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+}
+
+.cartable-icon.task {
+    background: rgba(105, 108, 255, .12);
+    color: #696cff;
+}
+
+.cartable-icon.payment {
+    background: rgba(255, 171, 0, .14);
+    color: #ffab00;
+}
+
+.cartable-icon.invoice {
+    background: rgba(3, 195, 236, .13);
+    color: #03c3ec;
+}
+
+.cartable-content {
+    width: 100%;
+}
+
+.cartable-content strong {
+    font-size: .95rem;
+    color: var(--cartable-heading);
+}
+
+.cartable-content p {
+    color: var(--cartable-text);
+    line-height: 1.6;
+}
+
+.cartable-content small {
+    color: var(--cartable-muted);
+    font-weight: 600;
+}
+
+.cartable-pill {
+    border-radius: 999px;
+    padding: .25rem .6rem;
+    font-size: .68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: rgba(105, 108, 255, .12);
+    color: #696cff;
+}
+
+.cartable-pill.critical,
+.cartable-pill.high {
+    background: rgba(255, 91, 92, .15);
+    color: #ff5b5c;
+}
+
+.cartable-pill.warning,
+.cartable-pill.medium {
+    background: rgba(255, 171, 0, .16);
+    color: #ffab00;
+}
+
+.cartable-pill.info,
+.cartable-pill.normal,
+.cartable-pill.low {
+    background: rgba(57, 218, 138, .15);
+    color: #39da8a;
+}
+
+.dropdown-notifications-archive {
+    color: var(--cartable-muted);
+}
+
+.dropdown-notifications-archive:hover {
+    color: #ff5b5c;
+}
+
+.cartable-empty {
+    min-height: 12rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: var(--cartable-text);
+    gap: .5rem;
+    background: var(--cartable-panel);
+}
+
+.cartable-empty i {
+    font-size: 2.4rem;
+    color: #39da8a;
+}
+
+.all-button {
+    border: none;
+    padding: 0;
+    width: 100%;
+    background: var(--cartable-footer);
+}
+
+.all-button .dropdown-item {
+    color: var(--cartable-heading) !important;
+}
+
+@media (max-width: 767.98px) {
+    .cartable-dropdown {
+        width: 92vw !important;
+    }
+}
+
+/* Final polish: keep a single internal scrollbar in the cartable popup. */
+.cartable-dropdown,
+.cartable-dropdown .ul-style {
+    overflow: hidden !important;
+}
+
+.cartable-dropdown .dropdown-notifications-list.scrollable-container.scroll {
+    max-height: 28rem !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+}
+
+.cartable-dropdown .dropdown-notifications-list.scrollable-container.scroll::-webkit-scrollbar {
+    width: 6px;
+}
+
+.cartable-dropdown .dropdown-notifications-list.scrollable-container.scroll::-webkit-scrollbar-thumb {
+    background: rgba(105,108,255,.35);
+    border-radius: 999px;
+}

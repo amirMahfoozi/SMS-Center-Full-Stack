@@ -1,0 +1,30 @@
+<div class="chart-list row">
+  <div class="col-xxl-4 col-xl-6 col-lg-6 col-12">
+    <div class="card p-2 m-2 fix-middle-height">
+      <app-apex-chart-generator style="height: 100%;" [backendValue]="lineChartModel1" [chartType]="'ColumnChart'"
+        [title]="title"></app-apex-chart-generator>
+    </div>
+  </div>
+  <div class="col-xxl-4 col-xl-6 col-lg-6 col-12">
+    <div class="card p-2 m-2 fix-middle-height">
+      <app-apex-chart-generator style="height: 100%;" [backendValue]="lineChartModel2" [chartType]="'PolarArea'"
+        [title]="title"></app-apex-chart-generator>
+    </div>
+  </div>
+  <div class="col-xxl-4 col-xl-6 col-lg-6 col-12">
+    <div class="card p-2 m-2 fix-middle-height">
+      <app-apex-chart-generator style="height: 100%;" [backendValue]="lineChartModel3" [chartType]="'LineChart'"
+        [title]="title"></app-apex-chart-generator>
+    </div>
+  </div>
+  <div class="col-12">
+    <div class="card m-2 fix-middle-height">
+      <app-loading-panel *ngIf="loading"></app-loading-panel>
+      <app-chart-table *ngIf="!loading" [pageConfig]="pageConfig" [tableData]="tableData" [hideColumn]="hideColumn"
+      [loading]="loading" (load)="fetchData()" (searchData)="searchData()" [(direction)]="direction" 
+      [(searchKey)]="this.searchKey" [(searchValue)]="this.searchValue" (changeTimeChartChange)="changeTimeChart($event)" (changeDataChange)="changeData($event)">
+    </app-chart-table>
+    </div>
+  </div>
+
+</div>

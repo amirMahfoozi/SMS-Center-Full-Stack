@@ -1,0 +1,77 @@
+<div class="tour-system" *ngIf="tourService.isShow && item" [attr.dir]="tourService.currentDirection">
+  <div class="tour-dim"></div>
+  <div class="tour-spotlight" [style]="tourService.positionStyle"></div>
+
+  <aside class="tour-card" [style]="tourService.popoverPositionStyle">
+    <div class="tour-topbar">
+      <span class="tour-phase" *ngIf="item.phaseEn || item.phaseFa">
+        {{ item | translateData:'phase' }}
+      </span>
+      <span class="tour-counter">
+        {{ tourService.thisTourIndex + 1 }} / {{ tourService.tourItems.length }}
+      </span>
+      <button type="button" class="tour-close" (click)="skip()" [attr.aria-label]="'Close' | translate">
+        <i class="bx bx-x"></i>
+      </button>
+    </div>
+
+    <div class="tour-progress">
+      <span [style.width.%]="tourService.progressPercent()"></span>
+    </div>
+
+    <div class="tour-header">
+      <div class="tour-icon"><i [class]="item.icon || 'bx bx-map-alt'"></i></div>
+      <div>
+        <h5>{{ item | translateData:'title' }}</h5>
+        <p *ngIf="item.subtitleEn || item.subtitleFa">{{ item | translateData:'subtitle' }}</p>
+      </div>
+    </div>
+
+    <div class="tour-content">
+      <p>{{ item | translateData:'content' }}</p>
+
+      <div class="tour-info action" *ngIf="item.actionEn || item.actionFa">
+        <strong><i class="bx bx-check-square"></i>{{ 'Tour.Action' | translate }}</strong>
+        <span>{{ item | translateData:'action' }}</span>
+      </div>
+
+      <div class="tour-info result" *ngIf="item.resultEn || item.resultFa">
+        <strong><i class="bx bx-target-lock"></i>{{ 'Tour.ExpectedResult' | translate }}</strong>
+        <span>{{ item | translateData:'result' }}</span>
+      </div>
+
+      <div class="tour-info hint" *ngIf="item.hintEn || item.hintFa">
+        <strong><i class="bx bx-bulb"></i>{{ 'Tour.Hint' | translate }}</strong>
+        <span>{{ item | translateData:'hint' }}</span>
+      </div>
+
+      <div class="tour-missing" *ngIf="!tourService.targetFound">
+        <i class="bx bx-info-circle"></i>
+        {{ 'Tour.TargetNotVisible' | translate }}
+      </div>
+
+      <div class="tour-waiting" *ngIf="tourService.stepWarning">
+        <i class="bx bx-info-circle"></i>
+        {{ tourService.stepWarning }}
+      </div>
+    </div>
+
+    <div class="tour-footer">
+      <button type="button" class="btn btn-label-secondary" (click)="previous()" [disabled]="tourService.thisTourIndex === 0">
+        <i class="bx bx-chevron-left"></i>
+        {{ 'Tour.Back' | translate }}
+      </button>
+
+      <div class="tour-footer-right">
+        <button type="button" class="btn btn-label-secondary" (click)="skip()">
+          {{ 'Tour.Exit' | translate }}
+        </button>
+        <button type="button" class="btn btn-primary" (click)="next()">
+          <span *ngIf="tourService.tourItems.length > tourService.thisTourIndex + 1">{{ 'Tour.Next' | translate }}</span>
+          <span *ngIf="tourService.tourItems.length === tourService.thisTourIndex + 1">{{ 'Tour.Finish' | translate }}</span>
+          <i class="bx bx-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </aside>
+</div>

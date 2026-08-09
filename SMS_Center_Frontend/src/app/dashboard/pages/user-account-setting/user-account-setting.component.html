@@ -1,0 +1,88 @@
+<div class="settings-page">
+  <app-loading-panel *ngIf="loading"></app-loading-panel>
+
+  <ng-container *ngIf="!loading">
+    <section class="settings-hero settings-surface">
+      <div class="settings-icon"><i class="bx bx-user-cog"></i></div>
+      <div>
+        <span class="settings-kicker">{{ 'UserAccountSetting.UserAccountSetting' | translate }}</span>
+        <h2>{{ 'AccountSettingsTitle' | translate }}</h2>
+        <p>{{ 'AccountSettingsSubtitle' | translate }}</p>
+      </div>
+      <div class="settings-actions">
+        <button type="button" class="btn btn-label-secondary" (click)="reset()">{{ 'Cancel' | translate }}</button>
+        <button type="button" class="btn btn-primary" (click)="save()" [disabled]="saving">
+          <i class="bx bx-save"></i>{{ saving ? ('Saving' | translate) : ('SaveChanges' | translate) }}
+        </button>
+      </div>
+    </section>
+
+    <div class="alert alert-success mt-3" *ngIf="saved"><i class="bx bx-check-circle"></i> {{ 'SettingsSaved' | translate }}</div>
+    <div class="alert alert-danger mt-3" *ngIf="errorMessage">{{ errorMessage | translate }}</div>
+
+    <div class="row g-4 mt-1">
+      <div class="col-xl-7">
+        <section class="settings-card settings-surface">
+          <div class="card-title-line">
+            <i class="bx bx-id-card"></i>
+            <div><h5>{{ 'ProfileInformation' | translate }}</h5><span>{{ 'Basic user identity and contact fields' | translate }}</span></div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-field"><label>{{ 'FirstName' | translate }}</label><input class="form-control" [(ngModel)]="user.firstName"></div>
+            <div class="form-field"><label>{{ 'LastName' | translate }}</label><input class="form-control" [(ngModel)]="user.lastName"></div>
+            <div class="form-field"><label>{{ 'Profile.Email' | translate }}</label><input class="form-control" type="email" [(ngModel)]="user.email"></div>
+            <div class="form-field"><label>{{ 'MobilePhone' | translate }}</label><input class="form-control" dir="ltr" [(ngModel)]="user.mobilePhone"></div>
+            <div class="form-field"><label>{{ 'CompanyName' | translate }}</label><input class="form-control" [(ngModel)]="user.companyName"></div>
+            <div class="form-field"><label>{{ 'BrandName' | translate }}</label><input class="form-control" [(ngModel)]="user.brandName"></div>
+            <div class="form-field"><label>{{ 'Position' | translate }}</label><input class="form-control" [(ngModel)]="user.position"></div>
+            <div class="form-field"><label>{{ 'Birthday' | translate }}</label><input class="form-control" [(ngModel)]="user.birthday"></div>
+            <div class="form-field wide"><label>{{ 'Address' | translate }}</label><input class="form-control" [(ngModel)]="user.address"></div>
+            <div class="form-field"><label>{{ 'PostalCode' | translate }}</label><input class="form-control" dir="ltr" [(ngModel)]="user.zipCode"></div>
+            <div class="form-field"><label>{{ 'TimeOffset' | translate }}</label><input class="form-control" dir="ltr" [(ngModel)]="user.timeOffset"></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="col-xl-5">
+        <section class="settings-card settings-surface">
+          <div class="card-title-line">
+            <i class="bx bx-bell"></i>
+            <div><h5>{{ 'NotificationPreferences' | translate }}</h5><span>{{ 'Choose which operational messages this user receives' | translate }}</span></div>
+          </div>
+
+          <div class="switch-list">
+            <label class="switch-row">
+              <span><i class="bx bx-alarm"></i>{{ 'Send alarm' | translate }}</span>
+              <input type="checkbox" [(ngModel)]="user.sendalArm">
+            </label>
+            <label class="switch-row">
+              <span><i class="bx bx-receipt"></i>{{ 'Send invoice' | translate }}</span>
+              <input type="checkbox" [(ngModel)]="user.sendInvoice">
+            </label>
+            <label class="switch-row">
+              <span><i class="bx bx-line-chart"></i>{{ 'Send rate change' | translate }}</span>
+              <input type="checkbox" [(ngModel)]="user.sendRateChange">
+            </label>
+          </div>
+        </section>
+
+        <section class="settings-card settings-surface mt-4">
+          <div class="card-title-line">
+            <i class="bx bx-shield-quarter"></i>
+            <div><h5>{{ 'AccessAndVerification' | translate }}</h5><span>{{ 'Security status for this profile' | translate }}</span></div>
+          </div>
+
+          <div class="switch-list">
+            <label class="switch-row"><span><i class="bx bx-envelope"></i>{{ 'EmailVerified' | translate }}</span><input type="checkbox" [(ngModel)]="user.emailVerified"></label>
+            <label class="switch-row"><span><i class="bx bx-phone"></i>{{ 'PhoneVerified' | translate }}</span><input type="checkbox" [(ngModel)]="user.phoneVerified"></label>
+          </div>
+          <div class="role-panel mt-3">
+            <small>{{ 'Profile.Role' | translate }}</small>
+            <strong>{{ user.roleIds?.join(', ') || user.userType || 'Operator' }}</strong>
+          </div>
+        </section>
+      </div>
+    </div>
+  </ng-container>
+</div>

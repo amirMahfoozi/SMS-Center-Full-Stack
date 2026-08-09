@@ -1,0 +1,22 @@
+export interface Carrier {
+    id: string,
+    ownerId?: string,
+    resellerId?: string,
+    lastUpdatedBy?: string,
+    lastupdatedDate?: string,
+    dateAdded?: string,
+    friendlyName: string,
+
+    trustedCustomer: boolean,
+    credibility?: string,
+    contractCompany: string,
+    accountManager?: string,
+    address?: string,
+    comments?: string,
+    active: boolean,
+    inboundAllowed: boolean,
+    outboundAllowed: boolean,
+    setTest: boolean,
+    selfsIgnEdUp: boolean,
+    carrierType: string,
+}

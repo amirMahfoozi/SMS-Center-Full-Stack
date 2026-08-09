@@ -1,0 +1,36 @@
+:host {
+  --smsbox-panel: #ffffff;
+  --smsbox-panel-2: #f8fbff;
+  --smsbox-border: rgba(100,116,139,.15);
+  --smsbox-text: #66758a;
+  --smsbox-heading: #27364a;
+  --smsbox-shadow: 0 18px 45px rgba(15,23,42,.08);
+}
+:host-context(.dark-style), :host-context(.dark-layout), :host-context([data-theme='dark']) {
+  --smsbox-panel: #202a3d;
+  --smsbox-panel-2: #263247;
+  --smsbox-border: rgba(255,255,255,.08);
+  --smsbox-text: #b6c1d7;
+  --smsbox-heading: #f4f7ff;
+  --smsbox-shadow: 0 18px 45px rgba(0,0,0,.32);
+}
+.smsbox-card { position: relative; background: var(--smsbox-panel); border: 1px solid var(--smsbox-border); border-radius: 26px; box-shadow: var(--smsbox-shadow); color: var(--smsbox-text); overflow: hidden; }
+.smsbox-header { padding: 1.15rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; border-bottom: 1px solid var(--smsbox-border); }
+.smsbox-title { display: flex; align-items: center; gap: .85rem; }
+.smsbox-icon { width: 48px; height: 48px; border-radius: 16px; display: grid; place-items: center; background: rgba(105,108,255,.13); color: #696cff; font-size: 1.45rem; }
+.smsbox-title h5 { margin: 0; color: var(--smsbox-heading); font-weight: 900; }
+.smsbox-title small { color: var(--smsbox-text); }
+.smsbox-actions { display: flex; gap: .35rem; }
+.smsbox-actions button { width: 34px; height: 34px; border: 0; border-radius: 10px; background: var(--smsbox-panel-2); color: var(--smsbox-text); }
+.smsbox-body { padding: 1.15rem; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; }
+.form-field { display: grid; gap: .45rem; }
+.form-field.wide { grid-column: 1 / -1; }
+.form-field label { color: var(--smsbox-heading); font-weight: 800; }
+.form-control, .form-select { border-radius: 14px; background-color: var(--smsbox-panel-2); border-color: var(--smsbox-border); color: var(--smsbox-heading); }
+.sms-counter { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .8rem; }
+.sms-counter div { padding: .8rem; border-radius: 16px; background: var(--smsbox-panel-2); text-align: center; }
+.sms-counter strong { display: block; color: var(--smsbox-heading); font-size: 1.35rem; }
+.smsbox-footer { grid-column: 1 / -1; display: flex; gap: .7rem; }
+.smsbox-footer .btn { border-radius: 14px; font-weight: 800; display: inline-flex; align-items: center; gap: .45rem; }
+.alert { border-radius: 16px; display: flex; align-items: center; gap: .5rem; }
+@media (max-width: 767.98px) { .smsbox-body { grid-template-columns: 1fr; } .sms-counter { grid-template-columns: 1fr; } }

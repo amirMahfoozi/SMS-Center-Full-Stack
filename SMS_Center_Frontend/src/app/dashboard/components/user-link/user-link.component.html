@@ -1,0 +1,81 @@
+<li class="nav-item navbar-dropdown dropdown-user dropdown animate__animated animate__bounceInDown animate__delay-0-4s">
+    <a id="user-profile" class="nav-link dropdown-toggle hide-arrow" href="javascript:void(0);" data-bs-toggle="dropdown"
+    ngbTooltip="{{'topMenu.profile' | translate}}">
+        <div class="avatar avatar-online">
+            <img *ngIf="thisUser.ImageUrl==''||thisUser.ImageUrl==null;else firsthasImage"
+                src="../../assets/img/avatars/no-image.png" alt class="rounded-circle">
+            <ng-template #firsthasImage>
+
+                <img *ngIf="thisUser.ImageUrl!=''" [src]="thisUser.ImageUrl" alt class="rounded-circle">
+            </ng-template>
+        </div>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end">
+        <li>
+            <a class="dropdown-item">
+                <div class="d-flex">
+                    <div class="flex-shrink-0 me-3">
+                        <div class="avatar avatar-online mt-1">
+                            <img *ngIf="thisUser.ImageUrl==''||thisUser.ImageUrl==null;else secondhasImage"
+                                src="../../assets/img/avatars/no-image.png" alt class="rounded-circle">
+                            <ng-template #secondhasImage>
+
+                                <img *ngIf="thisUser.ImageUrl!=''" [src]="thisUser.ImageUrl" alt class="rounded-circle">
+                            </ng-template>
+                        </div>
+                    </div>
+                    <div class="flex-grow-1">
+                        <span class="fw-semibold d-block">
+                            {{ thisUser.FirstName }} {{ thisUser.LastName }}
+                        </span>
+                        <small>
+                            {{ thisUser.Username }}
+                        </small>
+                        <span class="role-chip" *ngIf="roleLabel">{{ roleLabel }}</span>
+                    </div>
+                </div>
+            </a>
+        </li>
+        <li>
+            <div class="dropdown-divider"></div>
+        </li>
+        <li>
+            <a class="dropdown-item" [routerLink]="userProfile">
+                <i class="bx bx-user me-2"></i>
+                <span class="align-middle">
+                    {{ 'UserLink.Profile' | translate }}
+                </span>
+            </a>
+        </li>
+        <li>
+            <a class="dropdown-item" [routerLink]="'userAccountSetting'">
+                <i class="bx bx-cog me-2"></i>
+                <span class="align-middle">
+                    {{ 'UserLink.Settings' | translate }}
+                </span>
+            </a>
+        </li>
+        <li>
+            <div class="dropdown-divider"></div>
+        </li>
+        <li>
+            <a class="dropdown-item" [routerLink]="helpCenter">
+                <i class="bx bx-support me-2"></i>
+                <span class="align-middle">
+                    {{ 'UserLink.Help' | translate }}
+                </span>
+            </a>
+        </li>
+        <li>
+            <div class="dropdown-divider"></div>
+        </li>
+        <li>
+            <a class="dropdown-item" href="javascript:void(0);" (click)="logout()">
+                <i class="bx bx-power-off me-2"></i>
+                <span class="align-middle">
+                    {{ 'Logout' | translate }}
+                </span>
+            </a>
+        </li>
+    </ul>
+</li>

@@ -1,0 +1,204 @@
+.button-box.ColumnChart {
+    width: 65%;
+    /* 73 */
+    padding: 2px;
+    margin-top: -1px;
+}
+
+.button-box.LineChart {
+    width: 65%;
+    padding: 3px;
+    margin-top: -3px;
+}
+
+.button-box.BarChart {
+    width: 94%;
+    padding: 4px;
+    margin-top: -4px;
+}
+
+.button-box.PolarArea {
+    width: 94%;
+    padding: 4px;
+    margin-top: -3px;
+}
+
+.dropdown-menu.dropdown-menu-end {
+    max-height: 20rem;
+    overflow-y: auto;
+}
+
+
+@media screen and (max-width: 3900px) and (min-width: 3601px) {
+
+    .button-box.ColumnChart {
+        width: 88%;
+    }
+
+    .button-box.PolarArea {
+        width: 99%;
+    }
+
+    .button-box.BarChart {
+        width: 98%;
+    }
+
+    .button-box.LineChart {
+        width: 88%;
+    }
+}
+
+@media screen and (max-width: 3100px) and (min-width: 2801px) {
+
+    .button-box.ColumnChart {
+        width: 83%;
+    }
+
+    .button-box.PolarArea {
+        width: 97%;
+    }
+
+    .button-box.BarChart {
+        width: 97%;
+    }
+
+    .button-box.LineChart {
+        width: 83%;
+    }
+}
+
+@media screen and (max-width: 2800px) and (min-width: 2401px) {
+
+    .button-box.ColumnChart {
+        width: 81%;
+    }
+
+    .button-box.PolarArea {
+        width: 96%;
+    }
+
+    .button-box.BarChart {
+        width: 96.5%
+    }
+
+    .button-box.LineChart {
+        width: 81%;
+    }
+}
+
+@media screen and (max-width: 2400px) and (min-width: 2201px) {
+
+    .button-box.ColumnChart {
+        width: 79.5%;
+    }
+
+    .button-box.PolarArea {
+        width: 96%;
+    }
+
+    .button-box.BarChart {
+        width: 96%
+    }
+
+    .button-box.LineChart {
+        width: 80%;
+    }
+}
+
+@media screen and (max-width: 2201px) and (min-width: 2101px) {
+
+    .button-box.ColumnChart {
+        width: 77%;
+    }
+
+    .button-box.PolarArea {
+        width: 96%;
+    }
+
+    .button-box.BarChart {
+        width: 96%
+    }
+
+    .button-box.LineChart {
+        width: 77%;
+    }
+}
+
+@media screen and (max-width: 2100px) and (min-width: 1901px) {
+
+    .button-box.ColumnChart {
+        width: 73%;
+    }
+
+    .button-box.PolarArea {
+        width: 95%;
+    }
+
+    .button-box.BarChart {
+        width: 95%
+    }
+
+    .button-box.LineChart {
+        width: 73%;
+    }
+}
+
+@media screen and (max-width: 1900px) and (min-width: 1701px) {
+
+    .button-box.ColumnChart {
+        width: 70%;
+    }
+
+    .button-box.PolarArea {
+        width: 95%;
+    }
+
+    .button-box.BarChart {
+        width: 95%
+    }
+
+    .button-box.LineChart {
+        width: 70%;
+    }
+}
+
+@media screen and (max-width: 1700px) and (min-width: 1501px) {
+
+    .button-box.ColumnChart {
+        width: 65%;
+        margin-top: -3px
+    }
+
+    .button-box.PolarArea {
+        width: 94%;
+        margin-top: -5px;
+    }
+
+    .button-box.BarChart {
+        width: 94%
+    }
+
+    .button-box.LineChart {
+        width: 65%;
+    }
+}
+
+@media screen and (max-width: 1300px) and (min-width: 1101px) {
+
+    .button-box.ColumnChart {
+        width: 55%;
+        margin-top: -3px
+    }
+
+    .button-box.PolarArea {
+        width: 93%;
+    }
+
+    .button-box.BarChart {
+        width: 92%
+    }
+
+    .button-box.LineChart {
+        width: 55%;
+    }
+}

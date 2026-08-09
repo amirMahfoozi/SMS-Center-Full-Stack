@@ -1,0 +1,23 @@
+.verified-icon{
+    color:#39DA8A;
+    font-size:1.5rem;
+}
+
+.optional-icon{
+    color:#5A8DEE;
+    font-size:1.5rem;
+}
+
+/* Prevent the timeline guide from continuing below the checklist content. */
+:host ::ng-deep .timeline {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+:host ::ng-deep .timeline-end-indicator {
+  display: none !important;
+}
+
+:host ::ng-deep .timeline .timeline-item:last-of-type::before {
+  display: none !important;
+}

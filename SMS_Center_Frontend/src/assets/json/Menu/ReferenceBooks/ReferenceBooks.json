@@ -1,0 +1,109 @@
+[
+    {
+        "parentId": "98c5e079-967b-4b59-887b-f1b11c4f060f",
+        "name": "0010",
+        "type": null,
+        "viewName": "Menu.BankAccounts",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-building-columns",
+        "urlfield": "BankAccounts",
+        "color": "#8032cd",
+        "id": "9b6e35c4-4dd0-4733-94bf-045cd118d5d0",
+        "friendlyName": "ReferenceBooksChild1"
+    },
+    {
+        "parentId": "98c5e079-967b-4b59-887b-f1b11c4f060f",
+        "name": "0020",
+        "type": null,
+        "viewName": "Menu.Tags",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-tag",
+        "urlfield": "/tag",
+        "color": "#8032cd",
+        "id": "c2aea837-d763-4589-9138-9f7e1a81e1d1",
+        "friendlyName": "ReferenceBooksChild2"
+    },
+    {
+        "parentId": "98c5e079-967b-4b59-887b-f1b11c4f060f",
+        "name": "0030",
+        "type": null,
+        "viewName": "Menu.ContractCompanies",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-address-card",
+        "urlfield": "javascript:void(0);",
+        "color": "#8032cd",
+        "id": "e0958f88-2142-4cb7-b39a-c8313ad45acd",
+        "friendlyName": "ReferenceBooksChild3"
+    },
+    {
+        "parentId": "98c5e079-967b-4b59-887b-f1b11c4f060f",
+        "name": "0040",
+        "type": null,
+        "viewName": "Menu.Currency",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-dollar-sign",
+        "urlfield": "currency",
+        "color": "#8032cd",
+        "id": "146c0494-9ff0-44b8-9e6c-59a9a11085ed",
+        "friendlyName": "ReferenceBooksChild4"
+    },
+    {
+        "parentId": "98c5e079-967b-4b59-887b-f1b11c4f060f",
+        "name": "0050",
+        "type": null,
+        "viewName": "Menu.ProductTypes",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-box",
+        "urlfield": "/ProductType",
+        "color": "#8032cd",
+        "id": "db41f12f-5e0c-4164-9c03-9a7127354bda",
+        "friendlyName": "ReferenceBooksChild5"
+    },
+    {
+        "parentId": "98c5e079-967b-4b59-887b-f1b11c4f060f",
+        "name": "0060",
+        "type": null,
+        "viewName": "Menu.Regions",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-globe",
+        "urlfield": "javascript:void(0);",
+        "color": "#8032cd",
+        "id": "37073977-c930-4ae1-b7d0-8d5cb6c70a83",
+        "friendlyName": "ReferenceBooksChild6"
+    },
+    {
+        "parentId": "98c5e079-967b-4b59-887b-f1b11c4f060f",
+        "name": "0070",
+        "type": null,
+        "viewName": "Menu.Units",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-house-user",
+        "urlfield": "/unit",
+        "color": "#8032cd",
+        "id": "834d064d-84e6-4cf5-a31c-3cd10d7a3bdb",
+        "friendlyName": "ReferenceBooksChild7"
+    }
+]

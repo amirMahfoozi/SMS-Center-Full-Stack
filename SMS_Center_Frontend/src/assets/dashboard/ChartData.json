@@ -1,0 +1,113 @@
+{
+    "chartData": [
+        {
+            "name": "Menu.partnumber",
+            "value": "partnumber"
+        },
+        {
+            "name": "Menu.sent",
+            "value": "sent"
+        },
+        {
+            "name": "Menu.totalsegment",
+            "value": "totalsegment"
+        },
+        {
+            "name": "Menu.priceclient",
+            "value": "priceclient"
+        },
+        {
+            "name": "Menu.pricevendor",
+            "value": "pricevendor"
+        },
+        {
+            "name": "Menu.msglength",
+            "value": "msglength"
+        },
+        {
+            "name": "Menu.delivered",
+            "value": "delivered"
+        },
+        {
+            "name": "Menu.reported",
+            "value": "reported"
+        },
+        {
+            "name": "Menu.queued",
+            "value": "queued"
+        },
+        {
+            "name": "Menu.attempts",
+            "value": "attempts"
+        },
+        {
+            "name": "Menu.sent",
+            "value": "sent"
+        },
+        {
+            "name": "Menu.timequeued",
+            "value": "timequeued"
+        },
+        {
+            "name": "Menu.deliverydelay",
+            "value": "deliverydelay"
+        },
+        {
+            "name": "Menu.sentdelay",
+            "value": "sentdelay"
+        },
+        {
+            "name": "Menu.timereported",
+            "value": "timereported"
+        },
+        {
+            "name": "Menu.mbr",
+            "value": "mbr"
+        },
+        {
+            "name": "Menu.Margin",
+            "value": "margin"
+        },
+        {
+            "name": "Menu.marginperattempts",
+            "value": "marginperattempts"
+        }
+    ],
+    "chartTime":[
+        {
+            "name": "Chart.hours",
+            "value": "1"
+        },
+        {
+            "name": "Chart.dayly",
+            "value": "30"
+        },
+        {
+            "name": "Chart.weekly",
+            "value": "7"
+        },
+        {
+            "name": "Chart.monthly",
+            "value": "365"
+        }
+    ],
+    "chartType":[
+        {
+            "name": "Chart.LineChart",
+            "value": "LineChart"
+        },
+        {
+            "name": "Chart.BarChart",
+            "value": "BarChart"
+        },
+        {
+            "name": "Chart.ColumnChart",
+            "value": "ColumnChart"
+        },
+        {
+            "name": "Chart.PolarAreaChart",
+            "value": "PolarArea"
+
+        }
+    ]
+}

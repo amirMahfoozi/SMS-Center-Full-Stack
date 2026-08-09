@@ -1,0 +1,85 @@
+<h4 class="breadcrumb-wrapper m-0"> {{'Dashboard' | translate}}</h4>
+<div class="chart-list d-flex">
+
+    <div class="col-12 p-2 m-2">
+        <button class="btn btn-label-primary" (click)="onSubmit()">{{'Save' | translate}}</button>
+        <ng-template #columnEditor let-modal class="modal modal-top fade">
+            <form class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title secondary-font" id="modalTopTitle">{{'ChoseCol' | translate}}</h5>
+                    <button type="button" class="btn-close" (click)="modal.dismiss('Cross click')"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body row">
+                    <div class="col-4">
+                        <label>Data Type</label>
+                        <select class="select2 form-select form-select-xs" [(ngModel)]="thisChart.chartDetail.field"
+                            [ngModelOptions]="{standalone: true}" data-allow-clear="true">
+                            <option value="">
+                                {{'select item' | translate}}
+                            </option>
+                            <option *ngFor="let dropDownItem of cahrtDataList" [attr.value]="dropDownItem.value">
+                                {{dropDownItem.name | translate}}
+                            </option>
+                        </select>
+                    </div>
+                    <div class="col-4">
+                        <label>Timing</label>
+                        <select class="select2 form-select form-select-xs" [(ngModel)]="thisChart.chartDetail.interval"
+                            [ngModelOptions]="{standalone: true}" data-allow-clear="true">
+                            <option value="">
+                                {{'select item' | translate}}
+                            </option>
+                            <option *ngFor="let dropDownItem of chartTimeList" [attr.value]="dropDownItem.value">
+                                {{dropDownItem.name| translate}}
+                            </option>
+                        </select>
+                    </div>
+                    <div class="col-4">
+                        <label>Chart Type</label>
+                        <select class="select2 form-select form-select-xs" [(ngModel)]="thisChart.chartType"
+                            [ngModelOptions]="{standalone: true}" data-allow-clear="true">
+                            <option value="">
+                                {{'select item' | translate}}
+                            </option>
+                            <option *ngFor="let dropDownItem of chartTypeList" [attr.value]="dropDownItem.value">
+                                {{dropDownItem.name| translate}}
+                            </option>
+                        </select>
+                    </div>
+                    <div class="col-12">
+                        <label>Title</label>
+                        <input type="text" class="form-control" [(ngModel)]="thisChart.title"
+                            [ngModelOptions]="{standalone: true}" />
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-label-secondary" (click)="modal.dismiss('Cross click')">
+                        {{'Close' | translate}}
+                    </button>
+                    <button type="button" class="btn btn-primary" (click)="add()">
+                        {{'Save' | translate}}
+                    </button>
+                </div>
+            </form>
+        </ng-template>
+        <div class="row mb-2">
+            <app-loading-panel *ngIf="loadingPage"></app-loading-panel> 
+            <div class="col-xxl-4 col-xl-6 col-lg-6 col-12 mt-1 fix-height" *ngFor="let item of chartList;let i = index" id={{i}}>
+                <div class="card card-action mb-5">
+                    <app-apex-chart-generator style="height: 100%;" [backendValue]="item.chartDetail"
+                    [title]="item.title" [chartType]="item.chartType" [containerId]=i (removeChart) = "close($event)"></app-apex-chart-generator>
+                </div>
+            </div>
+            <div class="col-xxl-4 col-xl-6 col-lg-6 col-12 mt-1 fix-height">
+                <div class="card card-action mb-5">
+                    <button type="button" class="btn btn-label-primary add-btn" (click)="openModal(columnEditor)">
+                        <i class="fa fa-plus"></i>
+                        Add
+                    </button>
+                </div>
+            </div>
+        </div>
+        <app-success-alert *ngIf="actionCompeleted" (click)="actionCompeleted=false"></app-success-alert>
+    </div>
+</div>

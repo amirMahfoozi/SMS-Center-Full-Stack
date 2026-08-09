@@ -1,0 +1,51 @@
+# ------------------------------
+# Root
+# ------------------------------
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# ------------------------------
+# Angular frontend
+# ------------------------------
+frontend/node_modules/
+frontend/.angular/
+frontend/dist/
+frontend/.cache/
+frontend/coverage/
+frontend/.env
+frontend/.env.*
+frontend/Documentation.zip
+
+# ------------------------------
+# FastAPI / Python backend
+# ------------------------------
+backend/.venv/
+backend/venv/
+backend/.env
+backend/.env.*
+backend/__pycache__/
+backend/**/*.py[cod]
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.coverage
+backend/htmlcov/
+
+# Runtime / user-generated files
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Local SQLite runtime databases
+backend/data/*.db
+backend/data/*.sqlite
+backend/data/*.sqlite3
+
+# Packaging
+*.egg-info/
+build/
+dist/

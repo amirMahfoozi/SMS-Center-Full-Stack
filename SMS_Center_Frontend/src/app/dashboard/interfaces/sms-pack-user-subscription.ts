@@ -1,0 +1,17 @@
+export interface SmsPackUserSubscription {
+    id: string,
+    ownerId: string,
+    resellerId: string,
+    lastUpdatedBy: string,
+    lastupdatedDate: string,
+    dateAdded: string,
+    friendlyName: string,
+    accountBoughtId:string,
+    packageTxt?:string,
+    subscriptionDate?:string,
+    smsIncluded?:string,
+    smsUsed?:string,
+    smsLocked?:string,
+    priority: number,
+    closeDate?:string,
+}

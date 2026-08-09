@@ -1,0 +1,202 @@
+[
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "name": "0010",
+        "type": null,
+        "viewName": "Menu.AccountManagerHistory",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fas fa-user-tie",
+        "urlfield": "/accountMapping",
+        "color": "#4080bf",
+        "id": "a65aca6e-0b29-4fa1-89e6-d09f7020d76c",
+        "friendlyName": "AdministrationChild1"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "name": "0020",
+        "type": null,
+        "viewName": "Menu.EmailProccessingRules",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fas fa-envelope-open-text",
+        "urlfield": "javascript:void(0);",
+        "color": "#4080bf",
+        "id": "1408ab4b-b5a1-4ef4-808f-ce18ea124666",
+        "friendlyName": "AdministrationChild2"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "name": "0030",
+        "type": null,
+        "viewName": "Menu.OutgoingEmailAccount",
+        "roleName":  [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fas fa-envelopes-bulk",
+        "urlfield": "/outgoingemailaccountcomponent",
+        "color": "#4080bf",
+        "id": "6ccec29c-7223-42e1-b5f7-6524a7690569",
+        "friendlyName": "AdministrationChild3"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "name": "0040",
+        "type": null,
+        "viewName": "Menu.ServiceNotification",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-notification",
+        "urlfield": "/servicenotification",
+        "color": "#4080bf",
+        "id": "7bee7338-9004-4665-a42e-42bde1752c29",
+        "friendlyName": "AdministrationChild4"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "name": "0050",
+        "type": null,
+        "viewName": "Menu.SystemJob",
+        "roleName":  [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fas fa-file-pen",
+        "urlfield": "/job",
+        "color": "#4080bf",
+        "id": "cbc40799-a6c3-495b-911c-b1a626ee673e",
+        "friendlyName": "AdministrationChild5"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "name": "0060",
+        "type": null,
+        "viewName": "Menu.SystemSettings",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-check-to-slot",
+        "urlfield": "javascript:void(0);",
+        "color": "#4080bf",
+        "id": "e7e9b2d4-c74b-438b-a49e-18b4896bb93a",
+        "friendlyName": "AdministrationChild6"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "name": "0070",
+        "type": null,
+        "viewName": "Menu.UserManagment",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fas fa-user-cog",
+        "urlfield": "javascript:void(0);",
+        "color": "#4080bf",
+        "id": "783bda38-0241-49cd-ae94-593b946c59f8",
+        "friendlyName": "AdministrationChild7"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "name": "0080",
+        "type": null,
+        "viewName": "Menu.TemplateManager",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fas fa-file-pen",
+        "urlfield": "javascript:void(0);",
+        "color": "#4080bf",
+        "id": "2bf9d303-9a62-474b-b9f8-8bb3fafd8b97",
+        "friendlyName": "AdministrationChild8"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "name": "0090",
+        "type": null,
+        "viewName": "Menu.TraceAnalyzer",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fas fa-scroll",
+        "urlfield": "/traceanalyzer",
+        "color": "#4080bf",
+        "id": "7300495a-bdfc-44f8-97b1-451134dcd8fc",
+        "friendlyName": "AdministrationChild9"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "name": "0100",
+        "type": null,
+        "viewName": "Menu.Translations",
+        "roleName":  [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fas fa-language",
+        "urlfield": "/TranslateEditor",
+        "color": "#4080bf",
+        "id": "22e30a92-7798-4efa-ad66-483ff12355d1",
+        "friendlyName": "AdministrationChild10"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "name": "0110",
+        "type": null,
+        "viewName": "Menu.ApiDocument",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bx-server",
+        "urlfield": "/ApiDocumentation",
+        "color": "#4080bf",
+        "id": "99cba7f1-3396-416a-bc24-91c73000bc7e",
+        "friendlyName": "AdministrationChild11"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "name": "0120",
+        "type": null,
+        "viewName": "Menu.MenuItems",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa-solid fa-bars",
+        "urlfield": "/MenuModel",
+        "color": "#4080bf",
+        "id": "ed1defa8-27a7-465b-b2cb-f411af215621",
+        "friendlyName": "AdministrationChild12"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "name": "0130",
+        "type": null,
+        "viewName": "Menu.ServiceNotifications",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa-solid fa-comment-medical",
+        "urlfield": "/ServiceNotifications",
+        "color": "#4080bf",
+        "id": "6e3500b6-9460-4a4e-9a75-176e1d496514",
+        "friendlyName": "AdministrationChild13"
+    }
+]

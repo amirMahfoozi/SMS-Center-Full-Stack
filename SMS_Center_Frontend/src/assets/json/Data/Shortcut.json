@@ -1,0 +1,50 @@
+[
+    {
+        "productId": null,
+        "title": "Short Code",
+        "iconField": "bx bx-code",
+        "urlfield": "/ShortCode",
+        "orderField": 0,
+        "shortDescription": "for set and show source number"
+    },
+    {
+        "productId": null,
+        "title": "product",
+        "iconField": "bx bxs-package",
+        "urlfield": "/product",
+        "orderField": 0,
+        "shortDescription": "for check all product"
+    },
+    {
+        "productId": null,
+        "title": "Account",
+        "iconField": "bx bxs-user-account",
+        "urlfield": "/account",
+        "orderField": 0,
+        "shortDescription": "for check all accounts"
+    },
+    {
+        "productId": null,
+        "title": "Cartable",
+        "iconField": "bx bx-briefcase",
+        "urlfield": "/Cartable",
+        "orderField": 0,
+        "shortDescription": "for check client payments"
+    },
+    {
+        "productId": null,
+        "title": "Outbox",
+        "iconField": "fa fa-share-from-square",
+        "urlfield": "/outbox",
+        "orderField": 0,
+        "shortDescription": "for monitoring sms"
+    },
+    {
+        "productId": null,
+        "title": "Send SMS",
+        "iconField": "fa fa-paper-plane",
+        "urlfield": "/sendSMS",
+        "orderField": 0,
+        "shortDescription": "for send SMS used"
+    }
+]

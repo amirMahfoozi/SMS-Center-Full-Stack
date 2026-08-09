@@ -1,0 +1,276 @@
+<div class="card">
+    <div class="card-datatable">
+        <app-loading-panel *ngIf="loading"></app-loading-panel>
+        <!-- table header -->
+        <div class="row p-1 m-0" style="width: 100%;">
+            <div class="col-sm-3 order-sm-1 col-12 order-1 p-lg-1 d-flex justify-content-sm-start align-content-sm-end align-items-sm-end
+            justify-content-center align-content-center align-items-center">
+                <button type="button" class="btn btn-icon btn-outline-primary me-1" data-bs-toggle="dropdown" aria-expanded="false">
+                  <i class='bx bx-hourglass'></i>
+                </button>
+                <ul #timetooltip class="dropdown-menu dropdown-menu-end">
+                  <li *ngFor="let item of chartData.chartTime">
+                    <a class="dropdown-item" href="javascript:void(0);" (click)="changeTimeChart(item.value)">
+                      {{ item.name | translate }}
+                    </a>
+                  </li>
+                </ul>
+                <button type="button" class="btn btn-icon btn-outline-primary me-1" data-bs-toggle="dropdown" aria-expanded="false">
+                  <i class='bx bx-data'></i>
+                </button>
+                <ul #datatooltip class="dropdown-menu dropdown-menu-end">
+                  <li *ngFor="let item of chartData.chartData">
+                    <a class="dropdown-item" href="javascript:void(0);" (click)="changeData(item.value)">
+                      {{ item.name | translate }}
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            <div
+                class="col-sm-6 order-sm-2 col-12 order-2 col d-flex justify-content-center align-content-center align-items-center">
+
+            </div>
+            <div class="col-sm-3 order-sm-3 col-12 order-3 p-lg-1 d-flex justify-content-sm-end align-content-sm-start align-items-sm-start
+                    justify-content-center align-content-center align-items-center">
+
+                <button type="button" class="btn btn-icon btn-outline-primary me-1" [ngbPopover]="popContent"
+                    ngbTooltip="{{ 'public.search'| translate }}" #pSearch="ngbPopover" [popoverTitle]="popTitle"
+                    [autoClose]="false" placement="bottom">
+                    <span class="tf-icons bx bx-search-alt"></span>
+                </button>
+
+                <button type="button" class="btn btn-icon btn-outline-primary"
+                    placement="bottom" ngbTooltip="{{'Reload' | translate}}" (click)="refreshData()">
+                    <span class="tf-icons bx bx-refresh"></span>
+                </button>
+
+                <button type="button" class="btn btn-icon btn-outline-primary mx-1" (click)="openModal(columnEditor,'')"
+                    placement="bottom" ngbTooltip="{{'Settings' | translate}}">
+                    <span class="tf-icons bx bx-cog"></span>
+                </button>
+                <ng-template #columnEditor let-modal class="modal modal-top fade">
+                    <form class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title secondary-font" id="modalTopTitle">{{'ChoseCol' | translate}}</h5>
+                            <button type="button" class="btn-close" (click)="modal.dismiss('Cross click')"
+                                aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="row">
+                                <label class="switch switch-square">
+                                    <input type="checkbox" class="switch-input" (change)="checkAll()" checked>
+                                    <span class="switch-toggle-slider">
+                                        <span class="switch-on"><i class="bx bx-check"></i></span>
+                                        <span class="switch-off"><i class="bx bx-x"></i></span>
+                                    </span>
+                                    <span class="switch-label">{{'All' | translate}}</span>
+                                </label>
+                                <div *ngFor="let item of this.tableData.tableHeader" class="col-6">
+                                    <label class="switch switch-square">
+                                        <input type="checkbox" class="switch-input" [checked]="!item.hide"
+                                            (change)="item.hide = !item.hide">
+                                        <span class="switch-toggle-slider">
+                                            <span class="switch-on"><i class="bx bx-check"></i></span>
+                                            <span class="switch-off"><i class="bx bx-x"></i></span>
+                                        </span>
+                                        <span class="switch-label">{{ item.name | translate }}</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-label-secondary"
+                                (click)="modal.dismiss('Cross click')">
+                                {{'Close' | translate}}
+                            </button>
+                            <button type="button" class="btn btn-primary" (click)="modal.close('Save click')">{{'Save' |
+                                translate}}</button>
+                        </div>
+                    </form>
+                </ng-template>
+
+                <button type="button" class="btn btn-icon btn-outline-primary" placement="bottom"
+                    ngbTooltip="{{'Print' | translate}}">
+                    <span class="tf-icons bx bx-printer"></span>
+                </button>
+
+                <button type="button" class="btn btn-icon btn-outline-primary ms-1" placement="bottom"
+                    ngbTooltip="{{'Explanation' | translate}}">
+                    <span class="tf-icons bx bx-question-mark"></span>
+                </button>
+            </div>
+        </div>
+        <!-- table header -->
+
+        <!-- Table body -->
+        <div class="table-responsive">
+
+            <ng-template #showData>
+                <table class="table datatables-ajax">
+                    <thead>
+                        <tr class="table-light">
+                            <th class="side-column  px-1" scope="col">
+                                #
+                            </th>
+
+
+                            <th *ngFor="let item of tableData?.tableShowHeader" scope="col" [ngClass]="item.sort"
+                                 class="sortable" (click)="changeSorting()">
+                                {{item.name | translate}}
+
+                            </th>
+
+                            <th class="side-column  px-1" scope="col">
+                                &#160;
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody *ngIf="tableData.tableShowBody.length>0;else noData;">
+                        <tr *ngFor="let item of tableData.tableShowBody;let i=index;">
+                            <td class="side-column px-1" scop="row">{{ item.rowNum }}</td>
+
+                            <td *ngFor="let dataItem of item.data;">
+                                {{ dataItem }}
+                            </td>
+
+                            <td class="side-column px-1">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-outline-primary btn-icon"
+                                        (click)="getDetails(reportDetails,tableData.tableBody[i].data[0])" 
+                                        placement="start" ngbTooltip="{{'Details' | translate}}">
+                                        <i class="bx bx-show-alt"></i>
+                                    </button>
+                                    <ng-template #reportDetails let-modal class="modal modal-top  fade"
+                                        modalDialogClass="modal-xl">
+                                        <div class="modal-content modal-viewer">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title secondary-font" id="modalTopTitle">
+                                                    {{ 'details' | translate }}
+                                                </h5>
+                                                <button type="button" class="btn-close"
+                                                    (click)="modal.dismiss('Cross click')" aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <div class="row">
+                                                    <div
+                                                        class="col-12 d-flex flex-wrap align-content-center justify-content-between align-items-center p-0">
+                                                        <div *ngFor="let item of this.detailsModelTop" class="mb-1">
+                                                            <div class="card">
+                                                                <div class="card-body text-center modal-card p-1">
+                                                                    <span class="d-block mb-1 text-nowrap">
+                                                                        {{ item.label | translate }}
+                                                                    </span>
+                                                                    <h2 class="mb-n3">{{item.defValue}}</h2>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div
+                                                        class="col-12 d-flex flex-wrap align-content-center justify-content-center align-items-center mb-1 p-0">
+                                                        <div class="card">
+                                                            <div class="card-body row">
+                                                                <div *ngFor="let item of this.detailsModelMiddle;let i=index;"
+                                                                    class="col-4 description-Item mb-3">
+                                                                    <span>
+                                                                        {{ item.label | translate }} :
+                                                                    </span>
+                                                                    <p class="ms-3 mb-0"
+                                                                        [ngClass]="{'description-border': i%3!=2}">{{
+                                                                        item.defValue }}</p>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div
+                                                        class="col-12 d-flex flex-wrap align-content-center justify-content-between align-items-center p-0">
+                                                        <div *ngFor="let item of this.detailsModelbotton" class="mb-1">
+                                                            <div class="card">
+                                                                <div class="card-body text-center modal-card p-1 checkBox-parent">
+                                                                    <span class="d-block mb-1">
+                                                                        {{ item.label | translate}}
+                                                                    </span>
+                                                                    <h2 class="mb-n3">
+                                                                        <i class="fa"
+                                                                            [ngClass]="{'fa-check-square': item.defValue,'fa-square-xmark':!item.defValue}"></i>
+                                                                    </h2>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+                                    </ng-template>
+
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                    <ng-template #noData>
+                        <tbody>
+                            <tr>
+                                <td [attr.colspan]="tableData.tableShowHeader.length+2" colspan="" scop="col">
+                                    &nbsp;
+                                </td>
+                            </tr>
+                        </tbody>
+                    </ng-template>
+
+                </table>
+                <div class="no-data-row" *ngIf="tableData.tableShowBody.length==0">
+                    <p>{{'NoData' | translate}}</p>
+                </div>
+            </ng-template>
+
+            <table class="table datatables-ajax" *ngIf="loading==true; else showData">
+                <thead>
+                    <tr class=" table-light">
+                        <th class="side-column  px-1" scope="col">
+                            #
+                        </th>
+
+
+                        <th scope="col" class="sortable">
+                            &#160;
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <td colspan="500">
+                        <div class="app-loading loading-table"></div>
+                    </td>
+                </tbody>>
+            </table>
+        </div>
+        <!-- Table body -->
+    </div>
+
+</div>
+
+<ng-template #popContent>
+    <div class="buttonBox d-flex justify-content-start align-content-center align-items-center my-2">
+        <label for="columnSelector" style="width: 20%;">{{'Col' | translate}}</label>
+        <select id="columnSelector" class="form-select" style="width: 80%;margin-right: 2%;" [(ngModel)]="searchKey">
+            <option *ngFor="let item of this.tableData.tableShowHeader" [value]="item.name">
+                {{ item.name | translate }}
+            </option>
+        </select>
+    </div>
+    <div class="buttonBox d-flex justify-content-start align-content-center align-items-center my-2">
+        <label for="searchInput" style="width: 20%;">{{'Col' | translate}}</label>
+        <input id="searchInput" type="text" class="form-control" style="width: 80%;margin-right: 2%;"
+            [(ngModel)]="searchValue">
+    </div>
+    <div class="buttonBox d-flex justify-content-start align-content-center align-items-center my-2">
+        <button class="btn btn-sm btn-primary mx-2"  type="button" (click)="search(pSearch)">{{'Search' |
+            translate}}</button>
+        <button class="btn btn-sm btn-label-secondary mx-2" (click)="pSearch.close()" type="button">{{'Close' |
+            translate}}</button>
+            <button class="btn btn-sm btn-label-danger mx-2" (click)="cancelSearch(pSearch)" type="button">{{'Cancel' |
+                translate}}</button>
+    </div>
+</ng-template>
+<ng-template #popTitle>{{'Search' | translate}}</ng-template>

@@ -1,0 +1,32 @@
+[
+    {
+        "parentId": "2bf9d303-9a62-474b-b9f8-8bb3fafd8b97",
+        "name": "0010",
+        "type": null,
+        "viewName": "Menu.TemplateEmail",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fas fa-at",
+        "urlfield": "/templateemail",
+        "color": "#79a6d2",
+        "id": "397f3ab4-dd89-42bb-91f4-31f3808de916",
+        "friendlyName": "AdministrationTemplateManagerChild1"
+    },
+    {
+        "parentId": "2bf9d303-9a62-474b-b9f8-8bb3fafd8b97",
+        "name": "0020",
+        "type": null,
+        "viewName": "Menu.ReplyTemplate",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fas fa-reply",
+        "urlfield": "/ReplyTemplate",
+        "color": "#79a6d2",
+        "id": "8095bd63-1a6e-473a-be5b-53a0f87bbc8a",
+        "friendlyName": "AdministrationTemplateManagerChild2"
+    }
+]

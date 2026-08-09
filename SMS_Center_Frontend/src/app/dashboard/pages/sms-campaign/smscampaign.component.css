@@ -1,0 +1,156 @@
+textarea {
+  resize: none;
+  border: 1px solid #c4c6c9;
+  border-radius: 5px;
+  height: 50%;
+  width: 100%;
+}
+
+.form-label {
+  padding: 1%;
+  padding-left: 4%;
+}
+
+.custom-option {
+  position: relative;
+  border: 1px solid #d4d8dd;
+  border-radius: 0.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3%;
+}
+
+.btn-add {
+  color: #5a8dee;
+  border-color: transparent;
+  background: #e5edfc;
+  border: 2px dashed;
+  border-radius: 3px;
+  width: 100%;
+  height: 100%;
+}
+
+.label-compaign {
+  padding: 2px;
+  font-size: larger;
+  margin: 2px;
+}
+
+.d-flex {
+  display: flex !important;
+  justify-content: space-around;
+}
+
+.fix-add {
+  height: 152px;
+  width: 196px;
+}
+
+.validation-alert {
+
+  top: 40%;
+  direction: rtl;
+  right: 4%;
+  color: red;
+  font-size: 12px;
+  position: absolute;
+}
+
+.validationAlert {
+  border-color: #ff5b5c;
+  /* color: #ff5b5c; */
+}
+
+textarea.validationAlert:focus-visible {
+  border-color: #ff5b5c !important;
+}
+
+.delete-campain {
+  position: absolute;
+  top: 0;
+  right: 0;
+  border: unset;
+  background-color: unset;
+  color: red;
+}
+
+.fix-buttons {
+  height: 152px;
+  width: 196px;
+  margin-bottom: 5%;
+}
+
+
+@media screen and (min-width: 801px) and (max-width: 1001px) {
+  #wizard-create-deal {
+    min-height: 27rem;
+  }
+}
+
+
+@media screen and (min-width: 1001px) and (max-width: 1201px) {
+  #wizard-create-deal {
+    min-height: 18rem;
+  }
+  .d-flex {
+    font-size: x-small;
+  }
+  .resposive-width {
+    max-width: 29rem;
+  }
+}
+
+@media screen and (min-width: 1201px) and (max-width: 1400px) {
+  #wizard-create-deal {
+    min-height: 22rem;
+  }
+}
+
+@media screen and (min-width: 1401px) and (max-width: 1600px) {
+  #wizard-create-deal {
+    min-height: 31rem;
+  }
+}
+
+@media screen and (min-width: 1601px) and (max-width: 1800px) {
+  #wizard-create-deal {
+    min-height: 37rem;
+  }
+}
+
+@media screen and (min-width: 1801px) and (max-width: 2000px) {
+  #wizard-create-deal {
+    min-height: 42rem;
+  }
+}
+
+@media screen and (min-width: 2001px) and (max-width: 2200px) {
+  #wizard-create-deal {
+    min-height: 44rem;
+  }
+}
+
+@media screen and (min-width: 2201px) and (max-width: 2410px) {
+  #wizard-create-deal {
+    min-height: 44rem;
+  }
+}
+
+@media screen and (min-width: 2411px) and (max-width: 2600px) {
+  #wizard-create-deal {
+    min-height: 45rem;
+  }
+}
+
+@media screen and (min-width: 2801px) and (max-width: 2900px) {
+  #wizard-create-deal {
+    min-height: 45rem;
+  }
+}
+
+@media screen and (min-width: 3801px) and (max-width: 3900px) {
+  #wizard-create-deal {
+    min-height: 27rem;
+  }
+}

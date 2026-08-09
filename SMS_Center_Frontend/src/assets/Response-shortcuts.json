@@ -1,0 +1,9 @@
+[
+    {
+        "title": "Dashboard",
+        "shortDescription": "Customize Report Dashboard",
+        "icon": "fa fa-gauge",
+        "url": "/dashboard",
+        "order": 1
+    }
+]

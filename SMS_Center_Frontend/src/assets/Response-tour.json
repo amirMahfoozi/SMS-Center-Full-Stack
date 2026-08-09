@@ -1,0 +1,15 @@
+{
+    "routing": "home",
+    "items": [
+        {
+            "title": "User Configuration",
+            "selector": "#user-confirm",
+            "content": "In this section, you can see all the things that are required to send SMS. If you don't have any of the items, please refer to the desired menu and make the definition"
+        },
+        {
+            "title": "Menu",
+            "selector": "#layout-menu",
+            "content": "You can see the menu in this section"
+        }
+    ]
+}

@@ -1,0 +1,443 @@
+[
+    {
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "693e668d-22db-43cc-a6ab-4fa94a818fa1"
+    },
+    {
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "98c5e079-967b-4b59-887b-f1b11c4f060f"
+    },
+    {
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "3f74b4fb-8b50-4911-9afe-8258b49cfd48"
+    },
+    {
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "1a8dff85-0c6a-45f2-9eba-d6ff3d2f0668"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "e7e9b2d4-c74b-438b-a49e-18b4896bb93a"
+    },
+    {
+        "parentId": "d8acfeb6-db39-41c6-b56b-23251f51f1d2",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "99cba7f1-3396-416a-bc24-91c73000bc7e"
+    },
+    {
+        "parentId": "e7e9b2d4-c74b-438b-a49e-18b4896bb93a",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "843f6197-48a5-4574-88d7-a542aa5b0737"
+    },
+    {
+        "parentId": "d4699f92-34e7-473a-ae91-9a3bc5e646c9",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "a8c61b15-f19e-424a-8e82-ff83fd3cd9ce"
+    },
+    {
+        "parentId": "693e668d-22db-43cc-a6ab-4fa94a818fa1",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "605495f1-11e4-457c-9542-d8b9c0ecceeb"
+    },
+    {
+        "parentId": "693e668d-22db-43cc-a6ab-4fa94a818fa1",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "c91bebf4-28a0-4dfe-9c50-bc2a0622d2e8"
+    },
+    {
+        "parentId": "605495f1-11e4-457c-9542-d8b9c0ecceeb",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "e218af4d-70b0-4101-8aa5-4230e053d9be"
+    },
+    {
+        "parentId": "c91bebf4-28a0-4dfe-9c50-bc2a0622d2e8",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "20122ae9-3eae-4cb3-b361-9157bb337a4a"
+    },
+    {
+        "parentId": "98c5e079-967b-4b59-887b-f1b11c4f060f",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "c2aea837-d763-4589-9138-9f7e1a81e1d1"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "7d2a085d-0d34-4dd1-8114-8e6d8153f166"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "ac3652ff-ed77-4a85-a8db-d6f0c8619544"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "3fc1029c-bdcf-4df1-a459-1ea18d0823df"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "6065a92a-014c-4d66-aab7-8d9643147af1"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "deffcdc2-c17b-4d49-8dbb-6419ed64886f"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "552db240-7e55-4671-9649-48d04fc6e78d"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "cdfefbae-23f7-40fb-988b-5975ea04a17e"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "be4d7b25-800a-4977-a3dd-48907cd7c407"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "aaef3afe-140d-48d1-a3e4-dc7ef6288a0f"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "085e26e2-9c87-4976-b8e0-71b1d5592778"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "27092402-fe12-4c2b-bac7-51d9db72da59"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "61f3ae3a-d491-46c8-8538-79da8ce744a2"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "74ef6b55-f9dc-4a57-84f6-4e5be8ee9019"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "85f8f540-aa4b-4585-89ed-9f9e03277984"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "b8825500-2704-4405-aaf6-ef8a2f7609e9"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "9476a436-b0ba-47bd-b2a5-2ef526614266"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "0b7050b1-edf6-472c-9a65-91e42cb33cdd"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "d8d8691f-6422-4d3d-ae3e-767ce2ff56f1"
+    },
+    {
+        "parentId": "3f74b4fb-8b50-4911-9afe-8258b49cfd48",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "d9f4f6b4-2ad6-48be-85f0-f2774a54cd97"
+    },
+    {
+        "parentId": "37598e24-09cb-4c5b-92b4-5a42edf0a54f",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "65f71310-c311-41d2-b158-017d1648487a"
+    },
+    {
+        "parentId": "d9f4f6b4-2ad6-48be-85f0-f2774a54cd97",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "c893cd91-d560-4638-a870-32a092ed1b43"
+    },
+    {
+        "parentId": "d9f4f6b4-2ad6-48be-85f0-f2774a54cd97",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "9d8649b7-6e57-4cea-816f-bbc45dfeb2e7"
+    },
+    {
+        "parentId": "1a8dff85-0c6a-45f2-9eba-d6ff3d2f0668",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "caaa4cdb-cd25-467e-b78c-559530fbb577"
+    },
+    {
+        "parentId": "1a8dff85-0c6a-45f2-9eba-d6ff3d2f0668",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "37b7f19d-e32b-4487-b08b-c2359e547799"
+    },
+    {
+        "parentId": "1a8dff85-0c6a-45f2-9eba-d6ff3d2f0668",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "1e2e7fcf-9a52-45f2-85e6-9ee98c75cb43"
+    },
+    {
+        "parentId": "1a8dff85-0c6a-45f2-9eba-d6ff3d2f0668",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "fd7ee72d-d55b-4585-b287-0aadb2e7041f"
+    },
+    {
+        "parentId": "1a8dff85-0c6a-45f2-9eba-d6ff3d2f0668",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "2027062b-9e8e-48a8-acec-4ee2af1bc718"
+    },
+    {
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "70136892-6d91-47cb-8b24-e884cdba1a27"
+    },
+    {
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "18638ae5-b826-4e9d-a346-0bf91fda6b83"
+    },
+    {
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "d8acfeb6-db39-41c6-b56b-23251f51f1d2"
+    },
+    {
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0"
+    },
+    {
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore",
+            "95942bb8-150d-4be6-9d38-824abafa9aeb"
+        ],
+        "id": "d4699f92-34e7-473a-ae91-9a3bc5e646c9"
+    }
+]

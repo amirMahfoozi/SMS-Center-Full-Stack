@@ -1,0 +1,83 @@
+<li class="nav-item dropdown-notifications navbar-dropdown dropdown me-3 me-xl-2 animate__animated animate__fadeInRight animate__delay-0-8s">
+    <a class="nav-link dropdown-toggle hide-arrow" href="javascript:void(0);" data-bs-toggle="dropdown"
+        aria-expanded="false" ngbTooltip="{{'/cartable' | translate}}">
+        <i class="bx bx-briefcase bx-sm"></i>
+        <span *ngIf="totalCount > 0" class="badge bg-danger rounded-pill badge-notifications">{{ totalCount }}</span>
+    </a>
+
+    <div class="dropdown-menu dropdown-menu-end py-0 cartable-dropdown">
+        <ul class="ul-style ps-0 mb-0">
+            <li class="dropdown-menu-header border-bottom">
+                <div class="dropdown-header d-flex align-items-center py-3">
+                    <div>
+                        <h5 class="text-body mb-0 me-auto secondary-font">Cartable</h5>
+                        <small class="text-muted">{{ totalCount }} finance and operations items</small>
+                    </div>
+                    <a href="javascript:void(0)" class="dropdown-notifications-all text-body ms-auto" (click)="clearList()"
+                        ngbTooltip="Clear visible items">
+                        <i class="bx fs-4 bx-check-double"></i>
+                    </a>
+                </div>
+            </li>
+
+            <app-loading-panel *ngIf="loading"></app-loading-panel>
+
+            <li class="dropdown-notifications-list scrollable-container scroll" *ngIf="!loading && totalCount > 0">
+                <ul class="list-group list-group-flush">
+                    <li *ngFor="let item of tasks; let i=index" class="list-group-item list-group-item-action dropdown-notifications-item cartable-list-item">
+                        <div class="cartable-icon task"><i class="bx bx-task"></i></div>
+                        <div class="cartable-content">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <strong>{{ item.title || 'Workflow task' }}</strong>
+                                <span class="cartable-pill" [ngClass]="(item.priority || 'normal').toLowerCase()">{{ item.priority || item.status }}</span>
+                            </div>
+                            <p class="mb-1">{{ item.description || item.module || 'Operational approval item' }}</p>
+                            <small>{{ item.module || 'Operations' }} · {{ shortDate(item.createdAt || item.dueAt) }}</small>
+                        </div>
+                        <a href="javascript:void(0)" class="dropdown-notifications-archive" (click)="closeItem('tasks', i, $event)"><span class="bx bx-x"></span></a>
+                    </li>
+
+                    <li *ngFor="let item of payments; let i=index" class="list-group-item list-group-item-action dropdown-notifications-item cartable-list-item">
+                        <div class="cartable-icon payment"><i class="bx bx-credit-card"></i></div>
+                        <div class="cartable-content">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <strong>{{ item.reference || 'Payment' }}</strong>
+                                <span class="cartable-pill warning">{{ item.status || 'Pending' }}</span>
+                            </div>
+                            <p class="mb-1">Bank payment waiting for mapping or confirmation</p>
+                            <small>${{ money(item.amount || item.amountDebited) }} · {{ shortDate(item.paidAt || item.paymentDate) }}</small>
+                        </div>
+                        <a href="javascript:void(0)" class="dropdown-notifications-archive" (click)="closeItem('payments', i, $event)"><span class="bx bx-x"></span></a>
+                    </li>
+
+                    <li *ngFor="let item of invoices; let i=index" class="list-group-item list-group-item-action dropdown-notifications-item cartable-list-item">
+                        <div class="cartable-icon invoice"><i class="bx bx-receipt"></i></div>
+                        <div class="cartable-content">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <strong>{{ item.invoiceNumber || 'Invoice' }}</strong>
+                                <span class="cartable-pill info">{{ item.status || 'Draft' }}</span>
+                            </div>
+                            <p class="mb-1">Invoice requires review before settlement</p>
+                            <small>${{ money(item.amount) }} · due {{ shortDate(item.dueDate) }}</small>
+                        </div>
+                        <a href="javascript:void(0)" class="dropdown-notifications-archive" (click)="closeItem('invoices', i, $event)"><span class="bx bx-x"></span></a>
+                    </li>
+                </ul>
+            </li>
+
+            <li *ngIf="!loading && totalCount === 0" class="cartable-empty">
+                <i class="bx bx-check-shield"></i>
+                <strong>No pending cartable items</strong>
+                <span>Payments, invoices and operational approvals are clear.</span>
+            </li>
+
+            <li>
+                <button class="dropdown-menu-footer border-top all-button">
+                    <a class="dropdown-item d-flex justify-content-center p-3" [routerLink]="'/cartable'" routerLinkActive="active">
+                        Open cartable workspace
+                    </a>
+                </button>
+            </li>
+        </ul>
+    </div>
+</li>

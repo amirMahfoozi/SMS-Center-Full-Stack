@@ -1,0 +1,75 @@
+<li class="nav-item dropdown-notifications navbar-dropdown dropdown animate__animated animate__fadeInRight animate__delay-1-2s">
+    <a class="nav-link dropdown-toggle hide-arrow" href="javascript:void(0);" data-bs-toggle="dropdown"
+        aria-expanded="false" ngbTooltip="{{'topMenu.notification' | translate}}" (click)="fetchData()">
+        <i class="bx bx-bell bx-sm"></i>
+        <span *ngIf="unreadCount > 0" class="badge bg-danger rounded-pill badge-notifications">{{unreadCount}}</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end py-0 notification-center">
+        <li class="dropdown-menu-header border-bottom">
+            <div class="dropdown-header d-flex align-items-center py-3">
+                <div class="me-auto">
+                    <h5 class="text-body mb-0 secondary-font">Notification Center</h5>
+                    <small class="text-muted">{{unreadCount}} unread / {{totalCount}} total</small>
+                </div>
+                <a href="javascript:void(0)" class="dropdown-notifications-all text-body" (click)="clearList()"
+                    ngbTooltip="Mark all as read">
+                    <i class="bx fs-4 bx-envelope-open"></i>
+                </a>
+            </div>
+            <div class="notification-summary px-3 pb-3" *ngIf="summary">
+                <span class="summary-pill critical" *ngIf="summary.critical > 0">{{summary.critical}} critical</span>
+                <span class="summary-pill warning" *ngIf="summary.warning > 0">{{summary.warning}} warning</span>
+                <span class="summary-pill info" *ngIf="summary.info > 0">{{summary.info}} info</span>
+                <span class="summary-pill ok" *ngIf="unreadCount == 0">all clear</span>
+            </div>
+        </li>
+
+        <li class="dropdown-notifications-list scrollable-container">
+            <div class="notification-loading" *ngIf="loading">
+                <div class="app-loading small-loader"></div>
+                <span>Please wait ...</span>
+            </div>
+
+            <div class="notification-empty" *ngIf="!loading && apiResponse.length == 0">
+                <i class="bx bx-check-circle"></i>
+                <strong>No active notifications</strong>
+                <small>Operational alerts will appear here.</small>
+            </div>
+
+            <ul class="list-group list-group-flush" *ngIf="!loading && apiResponse.length > 0">
+                <li *ngFor="let item of apiResponse;let i=index"
+                    class="list-group-item list-group-item-action dropdown-notifications-item"
+                    [ngClass]="{'is-unread': !item.seen}" routerLink="/notifications" routerLinkActive="true"
+                    (click)="markRead(item)">
+                    <div class="d-flex align-items-start">
+                        <div class="flex-shrink-0 me-3">
+                            <div class="notification-icon" [ngClass]="getSeverityClass(item)">
+                                <i [class]="getSeverityIcon(item)"></i>
+                            </div>
+                        </div>
+                        <div class="flex-grow-1">
+                            <div class="d-flex align-items-center gap-2">
+                                <h6 class="mb-1">{{ item.title }}</h6>
+                                <span class="severity-badge" [ngClass]="getSeverityClass(item)">{{ item.severity }}</span>
+                            </div>
+                            <p class="mb-1">{{ item.message || item.shortDescription }}</p>
+                            <small class="text-muted">{{ item.source }} · {{ item.createdAt || item.dateAdded }}</small>
+                        </div>
+                        <div class="flex-shrink-0 dropdown-notifications-actions">
+                            <a href="javascript:void(0)" class="dropdown-notifications-read" (click)="markRead(item, $event)">
+                                <span class="badge badge-dot" [ngClass]="{ 'badge-dot-red': !item.seen }"></span>
+                            </a>
+                            <a href="javascript:void(0)" class="dropdown-notifications-archive"
+                                (click)="closeItem(item, i, $event)"><span class="bx bx-x"></span></a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </li>
+        <li class="dropdown-menu-footer border-top">
+            <a routerLink="/notifications" routerLinkActive="true" class="dropdown-item d-flex justify-content-center p-3">
+                All notifications
+            </a>
+        </li>
+    </ul>
+</li>

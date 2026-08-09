@@ -1,0 +1,308 @@
+[
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0010",
+        "type": null,
+        "viewName": "Menu.partnumber",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/PartNumber",
+        "color": "rgb(203 199 30)",
+        "id": "7d2a085d-0d34-4dd1-8114-8e6d8153f166",
+        "friendlyName": "ReportChild1"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0020",
+        "type": null,
+        "viewName": "Menu.totalsegment",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/TotalSegment",
+        "color": "rgb(203 199 30)",
+        "id": "ac3652ff-ed77-4a85-a8db-d6f0c8619544",
+        "friendlyName": "ReportChild2"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0030",
+        "type": null,
+        "viewName": "Menu.refnumber",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/RefNumber",
+        "color": "rgb(203 199 30)",
+        "id": "3fc1029c-bdcf-4df1-a459-1ea18d0823df",
+        "friendlyName": "ReportChild3"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0040",
+        "type": null,
+        "viewName": "Menu.priceclient",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/PriceClient",
+        "color": "rgb(203 199 30)",
+        "id": "6065a92a-014c-4d66-aab7-8d9643147af1",
+        "friendlyName": "ReportChild4"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0050",
+        "type": null,
+        "viewName": "Menu.pricevendor",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/PriceVendor",
+        "color": "rgb(203 199 30)",
+        "id": "deffcdc2-c17b-4d49-8dbb-6419ed64886f",
+        "friendlyName": "ReportChild5"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0060",
+        "type": null,
+        "viewName": "Menu.msglength",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/MsgLength",
+        "color": "rgb(203 199 30)",
+        "id": "552db240-7e55-4671-9649-48d04fc6e78d",
+        "friendlyName": "ReportChild6"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0070",
+        "type": null,
+        "viewName": "Menu.delivered",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/Delivered",
+        "color": "rgb(203 199 30)",
+        "id": "cdfefbae-23f7-40fb-988b-5975ea04a17e",
+        "friendlyName": "ReportChild7"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0080",
+        "type": null,
+        "viewName": "Menu.reported",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/Reported",
+        "color": "rgb(203 199 30)",
+        "id": "be4d7b25-800a-4977-a3dd-48907cd7c407",
+        "friendlyName": "ReportChild8"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0090",
+        "type": null,
+        "viewName": "Menu.queued",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/Queued",
+        "color": "rgb(203 199 30)",
+        "id": "aaef3afe-140d-48d1-a3e4-dc7ef6288a0f",
+        "friendlyName": "ReportChild9"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0100",
+        "type": null,
+        "viewName": "Menu.attempts",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/Attempts",
+        "color": "rgb(203 199 30)",
+        "id": "085e26e2-9c87-4976-b8e0-71b1d5592778",
+        "friendlyName": "ReportChild10"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0110",
+        "type": null,
+        "viewName": "Menu.Sent",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/Sent",
+        "color": "rgb(203 199 30)",
+        "id": "27092402-fe12-4c2b-bac7-51d9db72da59",
+        "friendlyName": "ReportChild11"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0120",
+        "type": null,
+        "viewName": "Menu.timequeued",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/TimeQueued",
+        "color": "rgb(203 199 30)",
+        "id": "61f3ae3a-d491-46c8-8538-79da8ce744a2",
+        "friendlyName": "ReportChild12"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0130",
+        "type": null,
+        "viewName": "Menu.deliverydelay",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/DeliveryDelay",
+        "color": "rgb(203 199 30)",
+        "id": "74ef6b55-f9dc-4a57-84f6-4e5be8ee9019",
+        "friendlyName": "ReportChild13"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0140",
+        "type": null,
+        "viewName": "Menu.sentdelay",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/SentDelay",
+        "color": "rgb(203 199 30)",
+        "id": "85f8f540-aa4b-4585-89ed-9f9e03277984",
+        "friendlyName": "ReportChild14"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0150",
+        "type": null,
+        "viewName": "Menu.timereported",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/TimeReported",
+        "color": "rgb(203 199 30)",
+        "id": "b8825500-2704-4405-aaf6-ef8a2f7609e9",
+        "friendlyName": "ReportChild15"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0160",
+        "type": null,
+        "viewName": "Menu.mbr",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/Mbr",
+        "color": "rgb(203 199 30)",
+        "id": "9476a436-b0ba-47bd-b2a5-2ef526614266",
+        "friendlyName": "ReportChild16"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0170",
+        "type": null,
+        "viewName": "Menu.Margin",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/Margin",
+        "color": "rgb(203 199 30)",
+        "id": "0b7050b1-edf6-472c-9a65-91e42cb33cdd",
+        "friendlyName": "ReportChild17"
+    },
+    {
+        "parentId": "9a8dff05-6e66-47ff-94d3-3f66c2da53b0",
+        "name": "0180",
+        "type": null,
+        "viewName": "Menu.marginperattempts",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-report",
+        "urlfield": "/MarginPerAttempts",
+        "color": "rgb(203 199 30)",
+        "id": "d8d8691f-6422-4d3d-ae3e-767ce2ff56f1",
+        "friendlyName": "ReportChild18"
+    }
+]

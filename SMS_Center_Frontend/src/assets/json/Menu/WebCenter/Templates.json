@@ -1,0 +1,17 @@
+[
+    {
+        "parentId": "ec8fc0f9-a950-4720-969f-ea525be6243e",
+        "name": "0010",
+        "type": null,
+        "viewName": "Menu.TextTemplate",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-file-word",
+        "urlfield": "TextTemplate",
+        "color": "#a3c0f5",
+        "id": "48d11bb0-ac0c-4b7c-a1d0-4e0845efa13e",
+        "friendlyName": "WebCenterTemplatesChild1"
+    }
+]

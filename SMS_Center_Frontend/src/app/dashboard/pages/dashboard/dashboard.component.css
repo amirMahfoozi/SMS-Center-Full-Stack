@@ -1,0 +1,14 @@
+.fix-middle-height{
+    height: 24.59rem;
+}
+
+.add-btn{
+    border: 2px dashed #d4d8dd;
+    height: inherit;
+    border-radius: 0.3125rem;
+}
+
+.fix-height{
+    height: 29.25rem;
+    margin-bottom: 1rem;
+}

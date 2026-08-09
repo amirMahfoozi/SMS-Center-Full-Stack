@@ -1,0 +1,110 @@
+.keysList {
+    height: 35rem;
+    border: 2px solid #cdd2d9;
+    border-radius: 5px;
+    background-color: #eceded;
+    overflow-y: auto;
+}
+
+.key-Item {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.key-edit {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.key-Item>button {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border: unset;
+    background-color: inherit;
+}
+
+.key-Item>button.active {
+    background-color: #cdd5ef;
+    color: black;
+    border-radius: 5px;
+}
+
+.key-Item>button:hover {
+    background-color: #cdd5ef;
+    color: black;
+    border-radius: 5px;
+}
+
+.key-header {
+    position: sticky;
+    top: 0%;
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #cdd2d9;
+    width: 100%;
+    background-color: #f0f0f0;
+}
+
+.input-group {
+    width: 50%;
+}
+
+.languageBox {
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 2%;
+}
+
+.languageBox>label {
+    width: 10%;
+}
+
+.languageBox>input {
+    width: 90%;
+}
+
+.key-confirm-footer {
+    position: sticky;
+    top: 100%;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    border-top: 2px solid #cdd2d9;
+    width: 100%;
+}
+
+.this-key {
+    display: flex;
+    align-content: center;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 2%;
+}
+
+.this-key>label {
+    width: 10%;
+}
+
+.this-key>input {
+    width: 90%;
+}
+
+.this-key>p {
+    margin: unset;
+    width: 90%;
+}

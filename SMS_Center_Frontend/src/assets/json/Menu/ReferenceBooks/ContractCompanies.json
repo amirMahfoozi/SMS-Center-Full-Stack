@@ -1,0 +1,17 @@
+[
+    {
+        "parentId": "e0958f88-2142-4cb7-b39a-c8313ad45acd",
+        "name": "0010",
+        "type": null,
+        "viewName": "Menu.ContractCompanies",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-address-card",
+        "urlfield": "/contract-company",
+        "color": "#8032cd",
+        "id": "bb60cc10-08f7-44ff-a983-8e247cd6fbc9",
+        "friendlyName": "ReferenceBooksContractCompaniesChild1"
+    }
+]

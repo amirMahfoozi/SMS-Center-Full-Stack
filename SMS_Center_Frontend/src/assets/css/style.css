@@ -1,0 +1,24 @@
+.layout-demo-wrapper>* {
+    width: 100%;
+}
+
+.btn-transparent-light {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+.btn-transparent-light:hover {
+    background-color: #e5e9ed !important;
+    box-shadow: 0 0.125rem 0.25rem rgba(147, 158, 170, 0.4) !important;
+    color: #263c55 !important;
+}
+
+th>button>i.bx-sort-alt-2,
+th>button>i.bx-sort-down,
+th>button>i.bx-sort-up {
+    transform: scale(1);
+}
+
+th>button>i.click {
+    transform: scale(1.2);
+}

@@ -1,0 +1,109 @@
+[
+    {
+        "parentId": "3f74b4fb-8b50-4911-9afe-8258b49cfd48",
+        "name": "0010",
+        "type": null,
+        "viewName": "Menu.Analytics",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-chart-column",
+        "urlfield": "javascript:void(0);",
+        "color": "#28d780",
+        "id": "5b947e71-7e99-4628-a3d2-a24e09ac57f9",
+        "friendlyName": "SMSChild1"
+    },
+    {
+        "parentId": "3f74b4fb-8b50-4911-9afe-8258b49cfd48",
+        "name": "0020",
+        "type": null,
+        "viewName": "Menu.EDRManagement",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-copy",
+        "urlfield": "edr",
+        "color": "#28d780",
+        "id": "9d60e3b2-1e0b-48be-a9b7-08f6419609ad",
+        "friendlyName": "SMSChild2"
+    },
+    {
+        "parentId": "3f74b4fb-8b50-4911-9afe-8258b49cfd48",
+        "name": "0030",
+        "type": null,
+        "viewName": "Menu.Rates",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-coins",
+        "urlfield": "javascript:void(0);",
+        "color": "#28d780",
+        "id": "115e5d5f-a8ca-4677-8cd0-bdcd7b16ea91",
+        "friendlyName": "SMSChild3"
+    },
+    {
+        "parentId": "3f74b4fb-8b50-4911-9afe-8258b49cfd48",
+        "name": "0040",
+        "type": null,
+        "viewName": "Menu.Routing",
+        "roleName": [
+            "ADMIN_Rolestore",
+            "RESELLER_Rolestore",
+            "USERENT_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-signs-post",
+        "urlfield": "javascript:void(0);",
+        "color": "#28d780",
+        "id": "d9f4f6b4-2ad6-48be-85f0-f2774a54cd97",
+        "friendlyName": "SMSChild4"
+    },
+    {
+        "parentId": "3f74b4fb-8b50-4911-9afe-8258b49cfd48",
+        "name": "0050",
+        "type": null,
+        "viewName": "Menu.TestSystem",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-desktop",
+        "urlfield": "TestSystem",
+        "color": "#28d780",
+        "id": "1fe22aae-9798-47ea-973a-efc84fc3d604",
+        "friendlyName": "SMSChild5"
+    },
+    {
+        "parentId": "3f74b4fb-8b50-4911-9afe-8258b49cfd48",
+        "name": "0060",
+        "type": null,
+        "viewName": "Menu.VolumeBasedDetails",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "bx bxs-cart",
+        "urlfield": "VolumeBasedDetails",
+        "color": "#28d780",
+        "id": "3ec75ead-9e05-4e8d-821c-8fdd8e6a68e6",
+        "friendlyName": "SMSChild6"
+    },
+    {
+        "parentId": "3f74b4fb-8b50-4911-9afe-8258b49cfd48",
+        "name": "0070",
+        "type": null,
+        "viewName": "Menu.ReferenceBooks",
+        "roleName": [
+            "ADMIN_Rolestore"
+        ],
+        "visible": true,
+        "icon": "fa fa-book",
+        "urlfield": "javascript:void(0);",
+        "color": "#28d780",
+        "id": "37598e24-09cb-4c5b-92b4-5a42edf0a54f",
+        "friendlyName": "SMSChild7"
+    }
+]

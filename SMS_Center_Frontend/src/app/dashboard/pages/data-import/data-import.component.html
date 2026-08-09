@@ -1,0 +1,158 @@
+<h4 class="breadcrumb-wrapper m-0"><span class="text-muted fw-light">Administration / System Settings / </span> Data Import</h4>
+
+<div class="import-page mt-3">
+  <div class="import-hero">
+    <div>
+      <span class="eyebrow">Bulk data onboarding</span>
+      <h3>Excel Data Import Wizard</h3>
+      <p>Upload a spreadsheet, choose the destination table, map Excel columns to entity fields, preview the records, then import them into SQLite through the FastAPI backend.</p>
+    </div>
+    <a class="btn btn-label-primary" href="assets/samples/smscenter_contact_import_sample.xlsx" download>
+      <i class="bx bx-download me-1"></i>
+      Download sample Excel
+    </a>
+  </div>
+
+  <div class="alert alert-warning" *ngIf="importError">
+    <i class="bx bx-error-circle me-1"></i>{{ importError }}
+  </div>
+
+  <div id="wizard-create-deal" class="bs-stepper vertical import-wizard">
+    <div class="bs-stepper-header">
+      <div class="step" [ngClass]="{'active': level == 1, 'crossed' : level > 1 }">
+        <button type="button" class="step-trigger" (click)="goToLevel(1)">
+          <span class="bs-stepper-circle"><i class='bx bx-cloud-upload'></i></span>
+          <span class="bs-stepper-label"><span class="bs-stepper-title">File Upload</span><span class="bs-stepper-subtitle">Select Excel file</span></span>
+        </button>
+      </div>
+      <div class="line"></div>
+      <div class="step" [ngClass]="{'active': level == 2, 'crossed' : level > 2 }">
+        <button type="button" class="step-trigger" (click)="goToLevel(2)">
+          <span class="bs-stepper-circle"><i class='bx bx-table'></i></span>
+          <span class="bs-stepper-label"><span class="bs-stepper-title">Destination Table</span><span class="bs-stepper-subtitle">Choose table and fields</span></span>
+        </button>
+      </div>
+      <div class="line"></div>
+      <div class="step" [ngClass]="{'active': level == 3, 'crossed' : level > 3 }">
+        <button type="button" class="step-trigger" (click)="goToLevel(3)">
+          <span class="bs-stepper-circle"><i class='bx bx-transfer'></i></span>
+          <span class="bs-stepper-label"><span class="bs-stepper-title">Mapping Preview</span><span class="bs-stepper-subtitle">Validate converted data</span></span>
+        </button>
+      </div>
+      <div class="line"></div>
+      <div class="step" [ngClass]="{'active': level == 4, 'crossed' : level > 4 }">
+        <button type="button" class="step-trigger" (click)="goToLevel(4)">
+          <span class="bs-stepper-circle"><i class="bx bx-check-shield"></i></span>
+          <span class="bs-stepper-label"><span class="bs-stepper-title">Import Report</span><span class="bs-stepper-subtitle">Result summary</span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="bs-stepper-content">
+      <div id="deal-type" class="content" [ngClass]="{'dstepper-block fv-plugins-bootstrap5 fv-plugins-framework active': level == 1}">
+        <div class="step-card">
+          <app-loading-panel *ngIf="loading" class="app-loading-panel"></app-loading-panel>
+          <app-read-excel (excleDataEvent)="receiveExcel($event)"></app-read-excel>
+          <div class="helper-box mt-3">
+            <i class="bx bx-info-circle"></i>
+            <span>Download the sample Excel and import it into the <strong>Contacts</strong> table.</span>
+          </div>
+        </div>
+        <div class="wizard-actions">
+          <button class="btn btn-label-secondary" disabled><i class="bx bx-chevron-left"></i> Before</button>
+          <button class="btn btn-primary" (click)="nextFromFile()" [disabled]="!hasExcel()">Next <i class="bx bx-chevron-right"></i></button>
+        </div>
+      </div>
+
+      <div id="deal-details" class="content" [ngClass]="{'dstepper-block fv-plugins-bootstrap5 fv-plugins-framework active': level == 2}">
+        <div class="step-card">
+          <div class="row g-3">
+            <div class="col-lg-5">
+              <label class="form-label">Destination table</label>
+              <select class="form-select" [(ngModel)]="destinationTable" (change)="getEntity()">
+                <option disabled value="">Select table</option>
+                <option *ngFor="let option of tableOptions" [value]="option.value">{{ option.label }} — {{ option.description }}</option>
+              </select>
+            </div>
+            <div class="col-lg-7">
+              <div class="mapping-summary">
+                <div><strong>{{ hasExcel() ? excleData.excleBody.length : 0 }}</strong><span>source rows</span></div>
+                <div><strong>{{ destinationColumn.length }}</strong><span>destination fields</span></div>
+                <div><strong>{{ mappedCount() }}</strong><span>mapped fields</span></div>
+              </div>
+            </div>
+          </div>
+
+          <app-loading-panel *ngIf="loading"></app-loading-panel>
+
+          <div class="mapping-grid mt-3" *ngIf="destinationColumn.length > 0">
+            <div *ngFor="let item of destinationColumn; let i = index" class="mapping-card" [ngClass]="item.isMap ? 'checked' : ''">
+              <div class="mapping-card-head">
+                <label class="form-check d-flex align-items-center gap-2 m-0">
+                  <input class="form-check-input" type="checkbox" [id]="'item'+i" [(ngModel)]="item.isMap">
+                  <span>{{ item.label }}</span>
+                </label>
+                <span class="badge bg-label-warning" *ngIf="item.required">required</span>
+              </div>
+              <select class="form-select mt-2" [disabled]="!item.isMap" [(ngModel)]="item.sourceColumn">
+                <option disabled value="">Select Excel column</option>
+                <option *ngFor="let sourceData of excleData.excelHeader; let j=index" [value]="j">{{ sourceData }}</option>
+              </select>
+              <small>{{ item.fieldName }} · {{ item.datatype }}</small>
+            </div>
+          </div>
+        </div>
+        <div class="wizard-actions">
+          <button class="btn btn-label-secondary" (click)="level=1"><i class="bx bx-chevron-left"></i> Before</button>
+          <button class="btn btn-primary" (click)="mapFinalTable()" [disabled]="!canMap()">Preview <i class="bx bx-chevron-right"></i></button>
+        </div>
+      </div>
+
+      <div id="deal-usage" class="content" [ngClass]="{'dstepper-block fv-plugins-bootstrap5 fv-plugins-framework active': level == 3}">
+        <div class="step-card">
+          <div class="preview-title">
+            <div><h5>Import preview</h5><span>{{ excleFinalData.excleBody.length }} records will be inserted into {{ destinationTable }}</span></div>
+          </div>
+          <div class="table-responsive preview-table">
+            <table class="table sjs-table col-12">
+              <thead class="header"><tr><th *ngFor="let item of excleFinalData.excelHeader">{{ item.label }}</th></tr></thead>
+              <tbody>
+                <tr *ngFor="let row of excleFinalData.excleBody | slice:0:15">
+                  <td *ngFor="let item of excleFinalData.excelHeader">{{ row[item.fieldName] }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="wizard-actions">
+          <button class="btn btn-label-secondary" (click)="level=2"><i class="bx bx-chevron-left"></i> Before</button>
+          <button class="btn btn-success" (click)="acceptFinal()"><i class="bx bx-import me-1"></i> Import records</button>
+        </div>
+      </div>
+
+      <div id="review-complete" class="content" [ngClass]="{'dstepper-block fv-plugins-bootstrap5 fv-plugins-framework active': level == 4}">
+        <div class="step-card result-card">
+          <app-loading-panel *ngIf="loading"></app-loading-panel>
+          <div *ngIf="!loading">
+            <div class="result-icon" [ngClass]="finalReport.isSuccess ? 'success' : 'error'">
+              <i class="bx" [ngClass]="finalReport.isSuccess ? 'bx-check' : 'bx-x'"></i>
+            </div>
+            <h4>{{ finalReport.isSuccess ? 'Import completed' : 'Import failed' }}</h4>
+            <p>{{ finalReport.isSuccess ? 'Records were saved through the FastAPI generic CRUD endpoint.' : 'Please review the error and try again.' }}</p>
+            <div class="result-grid">
+              <div><span>Destination</span><strong>{{ destinationTable }}</strong></div>
+              <div><span>Source rows</span><strong>{{ hasExcel() ? excleData.excleBody.length : 0 }}</strong></div>
+              <div><span>Imported</span><strong>{{ finalReport.recordFileCount }}</strong></div>
+              <div><span>Status</span><strong>{{ finalReport.isSuccess ? 'Success' : 'Error' }}</strong></div>
+            </div>
+            <div class="alert alert-danger mt-3" *ngIf="finalReport.errorMessage">{{ finalReport.errorMessage }}</div>
+          </div>
+        </div>
+        <div class="wizard-actions">
+          <button class="btn btn-label-secondary" (click)="level=3">Back to preview</button>
+          <button class="btn btn-primary" (click)="resetImport()">Import another file</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
